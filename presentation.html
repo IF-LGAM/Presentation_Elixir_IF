@@ -312,13 +312,13 @@ end</code></pre>
         <div class="slide-content">
           <div class="slide-header">
             <h2 class="slide-title">Atelier Pratique : Déployer et Étendre « Les Bons Comptes »</h2>
-            <p class="slide-subtitle">Une application fonctionnelle fournie pour se concentrer sur l'affichage et l'ajout temps réel</p>
+            <p class="slide-subtitle">2 heures en binôme : BDD Ecto, saisie réactive et synchronisation PubSub</p>
           </div>
 
           <div class="grid-3">
             <div class="x-card" style="display: flex; flex-direction: column; justify-content: space-between;">
               <div>
-                <span class="pill-tag solid">Missions Ciblées</span>
+                <span class="pill-tag solid">Missions Ciblées (2h)</span>
                 <h3 style="margin-top: 0.6rem; margin-bottom: 0.8rem;">Focus sur la Réactivité</h3>
                 <ul style="padding-left: 0; margin-bottom: 0;">
                   <li class="bullet-check"><strong>Base fournie clé en main :</strong> Aucun temps perdu sur la configuration : l'architecture, l'auth et la BDD sont déjà en place.</li>
@@ -339,7 +339,7 @@ end</code></pre>
                 <span class="pill-tag solid">Zéro Friction</span>
                 <h3 style="margin-top: 0.6rem; margin-bottom: 0.8rem;">Stack &amp; Outils Intégrés</h3>
                 <ul style="padding-left: 0; margin-bottom: 0;">
-                  <li class="bullet-check"><strong>Pile 100% Dockerisée :</strong> Phoenix 1.7 + PostgreSQL 15. Aucun runtime Elixir requis en local.</li>
+                  <li class="bullet-check"><strong>Pile 100% Dockerisée :</strong> Phoenix 1.8 + PostgreSQL 16. Aucun runtime Elixir requis en local.</li>
                   <li class="bullet-check"><strong>Dataset « Think HUGE » :</strong> 130+ porte-monnaies et 440+ dépenses pré-générées pour observer la scalabilité.</li>
                   <li class="bullet-check"><strong>LiveDashboard :</strong> Métriques machine et introspection des processus BEAM sur <code class="inline-code">/dev/dashboard</code>.</li>
                   <li class="bullet-check"><strong>Compte de test :</strong> <code class="inline-code">admin@exemple.com</code> / mot de passe : <code class="inline-code">admin123</code>.</li>
@@ -354,11 +354,11 @@ end</code></pre>
 
             <div class="x-card" style="display: flex; flex-direction: column; justify-content: space-between;">
               <div>
-                <span class="pill-tag gray">Terminal Rapide</span>
+                <span class="pill-tag gray">Procédure Fork</span>
                 <h3 style="margin-top: 0.6rem; margin-bottom: 0.8rem;">Démarrage en 3 Commandes</h3>
                 <div class="terminal-box" style="font-size: 0.76rem; line-height: 1.45; padding: 0.75rem 0.9rem;">
-                  <div style="color: var(--text-dim); margin-bottom: 0.35rem;"># 1. Cloner et lancer la pile</div>
-                  <div style="color: var(--accent-primary); font-weight: 600;">$ git clone git@github.com:IF-LGAM/les_bons_comptes.git</div>
+                  <div style="color: var(--text-dim); margin-bottom: 0.35rem;"># 1. Forker sur GitHub puis cloner</div>
+                  <div style="color: var(--accent-primary); font-weight: 600;">$ git clone git@github.com:&lt;fork&gt;/les_bons_comptes.git</div>
                   <div style="color: var(--text-main);">$ cd les_bons_comptes &amp;&amp; docker compose up -d</div>
                   <div style="color: var(--text-dim); margin-top: 0.5rem; margin-bottom: 0.35rem;"># 2. Initialiser la base &amp; le dataset</div>
                   <div style="color: var(--text-main);">$ docker compose exec web mix ecto.setup</div>
@@ -375,7 +375,7 @@ end</code></pre>
           </div>
 
           <div class="summary-box">
-            <span><strong>Consigne générale :</strong> Clonez le dépôt et suivez les instructions. L'équipe passe dans les rangs pour vous accompagner. Bon atelier à tous !</span>
+            <span><strong>Consigne générale :</strong> Forkez le dépôt officiel (IF-LGAM/les_bons_comptes) et travaillez en binôme. L'équipe passe dans les rangs pour vous accompagner.</span>
           </div>
         </div>
 
