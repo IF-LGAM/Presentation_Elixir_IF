@@ -24,9 +24,11 @@
 
   <style>
     /* Prévention du FOUC (Flash blanc avant chargement du JS) */
-    html.theme-dark, body.theme-dark {
+    html.theme-dark,
+    body.theme-dark {
       background-color: #141414;
     }
+
     /* Préservation du formatage multi-lignes dans le tiroir de notes rapide */
     #notesContent {
       white-space: pre-wrap;
@@ -42,8 +44,7 @@
        Header, Footer, Modales, Drawer de Notes et Pacing Tracker sont injectés
        automatiquement par le moteur src/js/deck.js.
        ===================================================================== -->
-  <div class="deck-container" id="deckContainer" data-brand="ELIXIR &amp; PHOENIX"
-    data-logo="assets/favicon.svg"
+  <div class="deck-container" id="deckContainer" data-brand="ELIXIR &amp; PHOENIX" data-logo="assets/favicon.svg"
     data-title="Elixir &amp; Phoenix : Le Web Haute Performance et Temps Réel" data-theme="dark">
 
     <main class="slides-viewport" id="viewport">
@@ -61,40 +62,48 @@
             </div>
 
             <h1 class="slide-title-hero">Elixir &amp; Phoenix Framework</h1>
-            <div class="slide-subtitle-hero">Scalabilité massive, résilience et paradigme fonctionnel au service du web moderne</div>
+            <div class="slide-subtitle-hero">Scalabilité massive, résilience et paradigme fonctionnel au service du web
+              moderne</div>
 
             <div class="grid-3" style="margin-top: 1.5rem; margin-bottom: 1.25rem; width: 100%; text-align: left;">
               <div class="x-card featured">
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
+                <div
+                  style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
                   <span class="pill-tag solid">Partie 1</span>
                   <span class="pill-tag gray">21 min</span>
                 </div>
                 <h3>Fondations &amp; Langage Elixir</h3>
-                <p style="color: var(--text-muted);">Genèse, paradigme fonctionnel, typage, concurrence BEAM et code en action.</p>
+                <p style="color: var(--text-muted);">Genèse, paradigme fonctionnel, typage, concurrence BEAM et code en
+                  action.</p>
               </div>
 
               <div class="x-card">
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
+                <div
+                  style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
                   <span class="pill-tag solid">Partie 2</span>
                   <span class="pill-tag gray">34 min</span>
                 </div>
                 <h3>Framework Phoenix &amp; Temps Réel</h3>
-                <p style="color: var(--text-muted);">Architecture Plug, LiveView réactif sans JS lourd et WebSockets massifs.</p>
+                <p style="color: var(--text-muted);">Architecture Plug, LiveView réactif sans JS lourd et WebSockets
+                  massifs.</p>
               </div>
 
               <div class="x-card">
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
+                <div
+                  style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
                   <span class="pill-tag solid">Partie 3</span>
                   <span class="pill-tag gray">5 min</span>
                 </div>
                 <h3>Démo, Quiz &amp; TP Pratique</h3>
-                <p style="color: var(--text-muted);">Mise en œuvre live de l'application « Les bons comptes » et questions.</p>
+                <p style="color: var(--text-muted);">Mise en œuvre live de l'application « Les bons comptes » et
+                  questions.</p>
               </div>
             </div>
 
             <div class="summary-box">
               <span>🎯</span>
-              <span><strong>Module Infrastructures &amp; Frameworks</strong> — Université Paris Dauphine-PSL / MIAGE</span>
+              <span><strong>Module Infrastructures &amp; Frameworks</strong> — Université de LILLE /
+                MIAGE</span>
             </div>
           </div>
         </div>
@@ -111,7 +120,8 @@
         data-notes="• Prise de parole &amp; Cadrage (1 min) : Nous ouvrons cette première grande partie dédiée aux fondations d'Elixir, pour une durée totale de 21 minutes.&#10;• Pourquoi cette étape : Avant d'aborder un framework comme Phoenix, il est indispensable de comprendre le moteur fonctionnel qui le propulse.&#10;• Le programme en 4 jalons :&#10;  1. Genèse &amp; Histoire (3 min) : D'où vient Elixir et à quelle rupture matérielle il répond.&#10;  2. Caractéristiques techniques (4 min) : Typage, compilation bytecode et fonctionnement de la machine virtuelle BEAM.&#10;  3. Paradigme fonctionnel (4 min) : Pourquoi abandonner la programmation objet et les mutations en mémoire.&#10;  4. Concepts &amp; Code concret (10 min) : Démonstrations de code, pattern matching, structs et pipe operator |>.&#10;• Transition : Je commence donc par le premier jalon : retour en 2011 avec la genèse du langage et le mur du multi-cœur.">
         <div class="slide-content">
           <div class="slide-hero">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem; width: 100%;">
+            <div
+              style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem; width: 100%;">
               <span class="pill-tag solid">PARTIE 1 : FONDATIONS</span>
               <span class="pill-tag gray">⏱ 21 min &bull; Slide 2/36</span>
             </div>
@@ -121,45 +131,54 @@
 
             <div class="grid-4" style="margin-top: 1.5rem; margin-bottom: 1.25rem; width: 100%; text-align: left;">
               <div class="x-card featured">
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
+                <div
+                  style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
                   <span class="pill-tag solid">Jalon 1</span>
                   <span class="pill-tag gray">3 min</span>
                 </div>
                 <h3>Genèse &amp; Histoire</h3>
-                <p style="color: var(--text-muted); font-size: 0.95rem;">José Valim (2012), les limites de la POO face aux multi-cœurs et l'héritage robuste d'Erlang/BEAM (1986).</p>
+                <p style="color: var(--text-muted); font-size: 0.95rem;">José Valim (2012), les limites de la POO face
+                  aux multi-cœurs et l'héritage robuste d'Erlang/BEAM (1986).</p>
               </div>
 
               <div class="x-card">
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
+                <div
+                  style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
                   <span class="pill-tag gray">Jalon 2</span>
                   <span class="pill-tag gray">4 min</span>
                 </div>
                 <h3>Caractéristiques &amp; BEAM</h3>
-                <p style="color: var(--text-muted); font-size: 0.95rem;">Langage de haut niveau, entièrement compilé en bytecode (<code>.beam</code>), typage fort et mémoire isolée.</p>
+                <p style="color: var(--text-muted); font-size: 0.95rem;">Langage de haut niveau, entièrement compilé en
+                  bytecode (<code>.beam</code>), typage fort et mémoire isolée.</p>
               </div>
 
               <div class="x-card">
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
+                <div
+                  style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
                   <span class="pill-tag gray">Jalon 3</span>
                   <span class="pill-tag gray">4 min</span>
                 </div>
                 <h3>Paradigme Fonctionnel</h3>
-                <p style="color: var(--text-muted); font-size: 0.95rem;">Penser déclaratif plutôt qu'impératif, immuabilité stricte des données et absence d'état partagé.</p>
+                <p style="color: var(--text-muted); font-size: 0.95rem;">Penser déclaratif plutôt qu'impératif,
+                  immuabilité stricte des données et absence d'état partagé.</p>
               </div>
 
               <div class="x-card">
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
+                <div
+                  style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
                   <span class="pill-tag gray">Jalon 4</span>
                   <span class="pill-tag gray">10 min</span>
                 </div>
                 <h3>Concepts &amp; Code</h3>
-                <p style="color: var(--text-muted); font-size: 0.95rem;">Pattern matching, fonctions pures, structs, flux avec pipe <code>|&gt;</code> et les pièges classiques.</p>
+                <p style="color: var(--text-muted); font-size: 0.95rem;">Pattern matching, fonctions pures, structs,
+                  flux avec pipe <code>|&gt;</code> et les pièges classiques.</p>
               </div>
             </div>
 
             <div class="summary-box">
               <span>💡</span>
-              <span><strong>Objectif de la partie :</strong> 21 minutes pour asseoir les fondations conceptuelles d'Elixir avant d'aborder Phoenix et le web temps réel.</span>
+              <span><strong>Objectif de la partie :</strong> 21 minutes pour asseoir les fondations conceptuelles
+                d'Elixir avant d'aborder Phoenix et le web temps réel.</span>
             </div>
           </div>
         </div>
@@ -181,7 +200,8 @@
               <span class="pill-tag gray">⏱ 3 min &bull; Slide 3/36</span>
             </div>
             <h2 class="slide-title">De l'Impasse Monocœur à la Naissance d'Elixir</h2>
-            <div class="slide-subtitle">Chronologie d'une transition : des verrous de la POO à la concurrence massive sur la BEAM</div>
+            <div class="slide-subtitle">Chronologie d'une transition : des verrous de la POO à la concurrence massive
+              sur la BEAM</div>
           </header>
 
           <!-- Stepper horizontal -->
@@ -225,9 +245,12 @@
               </div>
               <h3 style="color: var(--accent-danger, #ef4444);">Le Mur de la Concurrence</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
-                <li><strong>Mémoire partagée mutable :</strong> Corruption d'état fréquente et interblocages (deadlocks).</li>
-                <li><strong>Coût élevé des threads OS :</strong> Saturation mémoire dès quelques milliers de calculs concurrents.</li>
-                <li><strong>Fragilité systémique :</strong> Une exception non interceptée peut faire chuter le processus serveur complet.</li>
+                <li><strong>Mémoire partagée mutable :</strong> Corruption d'état fréquente et interblocages
+                  (deadlocks).</li>
+                <li><strong>Coût élevé des threads OS :</strong> Saturation mémoire dès quelques milliers de calculs
+                  concurrents.</li>
+                <li><strong>Fragilité systémique :</strong> Une exception non interceptée peut faire chuter le processus
+                  serveur complet.</li>
               </ul>
             </div>
 
@@ -238,16 +261,20 @@
               <h3 style="color: var(--accent-primary);">Productivité Moderne + Concurrence</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
                 <li><strong>Immuabilité des données :</strong> Zéro effet de bord indésirable ni verrou mémoire.</li>
-                <li><strong>Micro-processus BEAM :</strong> Légèreté extrême (~2 Ko par processus), des millions en parallèle.</li>
-                <li><strong>Philosophie « Let it crash » :</strong> Arbres de supervision réinitialisant automatiquement les pannes.</li>
-                <li><strong>Outillage de pointe :</strong> Gestionnaire Hex, outil unifié <code>mix</code> et macros métaprogrammation.</li>
+                <li><strong>Micro-processus BEAM :</strong> Légèreté extrême (~2 Ko par processus), des millions en
+                  parallèle.</li>
+                <li><strong>Philosophie « Let it crash » :</strong> Arbres de supervision réinitialisant automatiquement
+                  les pannes.</li>
+                <li><strong>Outillage de pointe :</strong> Gestionnaire Hex, outil unifié <code>mix</code> et macros
+                  métaprogrammation.</li>
               </ul>
             </div>
           </div>
 
           <div class="summary-box fragment" style="margin-top: 1rem;">
             <span>⚡</span>
-            <span><strong>Synthèse :</strong> Robustesse industrielle d'Erlang/BEAM (1986) + Ergonomie et productivité d'Elixir (2012) = Le langage taillé pour les architectures multi-cœurs.</span>
+            <span><strong>Synthèse :</strong> Robustesse industrielle d'Erlang/BEAM (1986) + Ergonomie et productivité
+              d'Elixir (2012) = Le langage taillé pour les architectures multi-cœurs.</span>
           </div>
         </div>
 
@@ -268,7 +295,8 @@
               <span class="pill-tag gray">⏱ 4 min &bull; Slide 4/36</span>
             </div>
             <h2 class="slide-title">Le Paradigme de Programmation</h2>
-            <div class="slide-subtitle">Penser déclaratif et fonctionnel : exprimer l'intention plutôt que la mutation</div>
+            <div class="slide-subtitle">Penser déclaratif et fonctionnel : exprimer l'intention plutôt que la mutation
+            </div>
           </header>
 
           <div class="grid-2">
@@ -278,9 +306,14 @@
               </div>
               <h3>Déclaratif vs Impératif</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
-                <li><strong>Ce que l'on veut obtenir :</strong> On décrit le résultat souhaité plutôt que la suite mécanique d'instructions d'allocation.</li>
-                <li><strong>Zéro boucle impérative :</strong> Absence de structures <code>for</code> ou <code>while</code> avec compteurs d'état mutables.</li>
-                <li><strong>Fonctions d'ordre supérieur :</strong> Utilisation naturelle de <code>Enum.map</code>, <code>Enum.filter</code>, <code>Enum.reduce</code> ou de la récursion.</li>
+                <li><strong>Ce que l'on veut obtenir :</strong> On décrit le résultat souhaité plutôt que la suite
+                  mécanique d'instructions d'allocation.</li>
+                <li><strong>Zéro boucle impérative :</strong> Absence de structures <code>for</code> ou
+                  <code>while</code> avec compteurs d'état mutables.
+                </li>
+                <li><strong>Fonctions d'ordre supérieur :</strong> Utilisation naturelle de <code>Enum.map</code>,
+                  <code>Enum.filter</code>, <code>Enum.reduce</code> ou de la récursion.
+                </li>
               </ul>
             </div>
 
@@ -290,16 +323,21 @@
               </div>
               <h3>Données Immuables &amp; Fonctions Pures</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
-                <li><strong>Immutabilité stricte :</strong> Les variables ne sont jamais modifiées sur place (aucun effet de bord caché en mémoire).</li>
-                <li><strong>Fonctions pures (f(x) = y) :</strong> Même entrée = toujours même sortie, sans dépendre d'un état extérieur invisible.</li>
-                <li><strong>Zéro classe, zéro objet :</strong> Pas de <code>this</code>, <code>self</code> ou <code>new</code>. Séparation nette entre données et modules de fonctions.</li>
+                <li><strong>Immutabilité stricte :</strong> Les variables ne sont jamais modifiées sur place (aucun
+                  effet de bord caché en mémoire).</li>
+                <li><strong>Fonctions pures (f(x) = y) :</strong> Même entrée = toujours même sortie, sans dépendre d'un
+                  état extérieur invisible.</li>
+                <li><strong>Zéro classe, zéro objet :</strong> Pas de <code>this</code>, <code>self</code> ou
+                  <code>new</code>. Séparation nette entre données et modules de fonctions.
+                </li>
               </ul>
             </div>
           </div>
 
           <div class="summary-box" style="margin-top: 1.5rem;">
             <span>💡</span>
-            <span><strong>Règle d'or :</strong> « En impératif, on commande à la machine comment modifier la mémoire. En déclaratif, on transforme des données immuables. »</span>
+            <span><strong>Règle d'or :</strong> « En impératif, on commande à la machine comment modifier la mémoire. En
+              déclaratif, on transforme des données immuables. »</span>
           </div>
         </div>
 
@@ -330,9 +368,12 @@
               </div>
               <h3>Dynamique mais Strict</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
-                <li><strong>Typage dynamique :</strong> Les types sont portés par les valeurs, pas par les déclarations de variables (<code>x = 42</code> puis <code>x = "texte"</code>).</li>
-                <li><strong>Typage fort :</strong> Zéro conversion implicite (l'opération <code>"5" + 5</code> déclenche une <code>ArithmeticError</code> immédiate).</li>
-                <li><strong>Spécifications formelles (<code>@spec</code>) :</strong> Contrats de types optionnels pour documenter et fiabiliser les API sans alourdir le code.</li>
+                <li><strong>Typage dynamique :</strong> Les types sont portés par les valeurs, pas par les déclarations
+                  de variables (<code>x = 42</code> puis <code>x = "texte"</code>).</li>
+                <li><strong>Typage fort :</strong> Zéro conversion implicite (l'opération <code>"5" + 5</code> déclenche
+                  une <code>ArithmeticError</code> immédiate).</li>
+                <li><strong>Spécifications formelles (<code>@spec</code>) :</strong> Contrats de types optionnels pour
+                  documenter et fiabiliser les API sans alourdir le code.</li>
               </ul>
             </div>
 
@@ -342,16 +383,20 @@
               </div>
               <h3>Des Types Primitifs Riches</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
-                <li><strong>Atomes (<code>:ok</code>, <code>:error</code>) :</strong> Constantes symboliques légères (simples entiers en mémoire), idéales pour exprimer les statuts.</li>
-                <li><strong>Tuples (<code>{:ok, resultat}</code>) :</strong> Collections ordonnées de taille fixe, parfaites pour les retours de fonctions structurés.</li>
-                <li><strong>Maps (<code>%&#123;nom: "Alice", solde: 100&#125;</code>) :</strong> Paires clé-valeur ultra-rapides pour modéliser les données métier.</li>
+                <li><strong>Atomes (<code>:ok</code>, <code>:error</code>) :</strong> Constantes symboliques légères
+                  (simples entiers en mémoire), idéales pour exprimer les statuts.</li>
+                <li><strong>Tuples (<code>{:ok, resultat}</code>) :</strong> Collections ordonnées de taille fixe,
+                  parfaites pour les retours de fonctions structurés.</li>
+                <li><strong>Maps (<code>%&#123;nom: "Alice", solde: 100&#125;</code>) :</strong> Paires clé-valeur
+                  ultra-rapides pour modéliser les données métier.</li>
               </ul>
             </div>
           </div>
 
           <div class="summary-box" style="margin-top: 1.5rem;">
             <span>⚡</span>
-            <span><strong>Règle d'or :</strong> « La flexibilité d'un langage dynamique alliée à la rigueur d'un typage fort sans conversions cachées. »</span>
+            <span><strong>Règle d'or :</strong> « La flexibilité d'un langage dynamique alliée à la rigueur d'un typage
+              fort sans conversions cachées. »</span>
           </div>
         </div>
 
@@ -382,9 +427,12 @@
               </div>
               <h3>Compilé, Pas Interprété !</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
-                <li><strong>Compilateur <code>elixirc</code> :</strong> Convertit le code source (<code>.ex</code>) en bytecode binaire optimisé (<code>.beam</code>).</li>
-                <li><strong>Vitesse d'exécution :</strong> Bien que sa syntaxe soit aussi fluide que celle de Python ou Ruby, Elixir est 100% compilé.</li>
-                <li><strong>Compilateur JIT intégré :</strong> La machine virtuelle convertit le bytecode en instructions machine natives (x86, ARM) à l'exécution.</li>
+                <li><strong>Compilateur <code>elixirc</code> :</strong> Convertit le code source (<code>.ex</code>) en
+                  bytecode binaire optimisé (<code>.beam</code>).</li>
+                <li><strong>Vitesse d'exécution :</strong> Bien que sa syntaxe soit aussi fluide que celle de Python ou
+                  Ruby, Elixir est 100% compilé.</li>
+                <li><strong>Compilateur JIT intégré :</strong> La machine virtuelle convertit le bytecode en
+                  instructions machine natives (x86, ARM) à l'exécution.</li>
               </ul>
             </div>
 
@@ -394,16 +442,20 @@
               </div>
               <h3>La Machine Virtuelle BEAM</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
-                <li><strong>Héritage industriel Erlang :</strong> Plus de 30 ans d'optimisation destiné aux télécoms et à la disponibilité continue.</li>
-                <li><strong>1 Scheduler par cœur CPU :</strong> Exploite pleinement le matériel multi-cœur sans aucun verrou global (adieu le GIL de Python ou Ruby).</li>
-                <li><strong>Soft Real-Time :</strong> Conçu pour garantir des latences prévisibles et bornées même sous forte saturation réseau.</li>
+                <li><strong>Héritage industriel Erlang :</strong> Plus de 30 ans d'optimisation destiné aux télécoms et
+                  à la disponibilité continue.</li>
+                <li><strong>1 Scheduler par cœur CPU :</strong> Exploite pleinement le matériel multi-cœur sans aucun
+                  verrou global (adieu le GIL de Python ou Ruby).</li>
+                <li><strong>Soft Real-Time :</strong> Conçu pour garantir des latences prévisibles et bornées même sous
+                  forte saturation réseau.</li>
               </ul>
             </div>
           </div>
 
           <div class="summary-box" style="margin-top: 1.5rem;">
             <span>⚙️</span>
-            <span><strong>Règle d'or :</strong> « La BEAM est à Elixir ce que la JVM est à Java : un moteur d'exécution compilé taillé pour la vitesse et la haute disponibilité. »</span>
+            <span><strong>Règle d'or :</strong> « La BEAM est à Elixir ce que la JVM est à Java : un moteur d'exécution
+              compilé taillé pour la vitesse et la haute disponibilité. »</span>
           </div>
         </div>
 
@@ -434,9 +486,12 @@
               </div>
               <h3>Des Tas Mémoire (Heaps) Privés</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
-                <li><strong>Pas de grand tas partagé :</strong> Contrairement à Java ou Go, il n'existe aucun tas mémoire global unique saturable.</li>
-                <li><strong>Micro-tas par processus :</strong> Chaque processus possède et gère son propre petit espace mémoire hermétique (~2 Ko).</li>
-                <li><strong>Partage structurel :</strong> L'immutabilité permet de réutiliser les sous-structures en RAM sans duplication inutile.</li>
+                <li><strong>Pas de grand tas partagé :</strong> Contrairement à Java ou Go, il n'existe aucun tas
+                  mémoire global unique saturable.</li>
+                <li><strong>Micro-tas par processus :</strong> Chaque processus possède et gère son propre petit espace
+                  mémoire hermétique (~2 Ko).</li>
+                <li><strong>Partage structurel :</strong> L'immutabilité permet de réutiliser les sous-structures en RAM
+                  sans duplication inutile.</li>
               </ul>
             </div>
 
@@ -446,16 +501,20 @@
               </div>
               <h3>Un Garbage Collector par Processus</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
-                <li><strong>Zéro « Stop-The-World » global :</strong> Le Garbage Collector d'un processus ne fige JAMAIS le reste de l'application.</li>
-                <li><strong>Nettoyage en microsecondes :</strong> Le GC s'exécute sur des volumes minuscules, sans pics de latence perceptibles.</li>
-                <li><strong>Nettoyage gratuit à la mort :</strong> Quand un processus court termine sa tâche, toute sa mémoire est libérée d'un bloc sans solliciter le GC.</li>
+                <li><strong>Zéro « Stop-The-World » global :</strong> Le Garbage Collector d'un processus ne fige JAMAIS
+                  le reste de l'application.</li>
+                <li><strong>Nettoyage en microsecondes :</strong> Le GC s'exécute sur des volumes minuscules, sans pics
+                  de latence perceptibles.</li>
+                <li><strong>Nettoyage gratuit à la mort :</strong> Quand un processus court termine sa tâche, toute sa
+                  mémoire est libérée d'un bloc sans solliciter le GC.</li>
               </ul>
             </div>
           </div>
 
           <div class="summary-box" style="margin-top: 1.5rem;">
             <span>🧹</span>
-            <span><strong>Règle d'or :</strong> « Cloisonner la mémoire par processus élimine le gel applicatif du Garbage Collector et garantit une latence ultra-stable. »</span>
+            <span><strong>Règle d'or :</strong> « Cloisonner la mémoire par processus élimine le gel applicatif du
+              Garbage Collector et garantit une latence ultra-stable. »</span>
           </div>
         </div>
 
@@ -485,11 +544,16 @@
                 <span class="pill-tag gray">Poids Plume</span>
               </div>
               <h3>Micro-Processus vs Threads OS</h3>
-              <div class="metric-value" style="font-size: 2.2rem; color: var(--accent-primary); margin: 0.5rem 0;">~2 Ko <span style="font-size: 1rem; color: var(--text-muted);">/ processus</span></div>
+              <div class="metric-value" style="font-size: 2.2rem; color: var(--accent-primary); margin: 0.5rem 0;">~2 Ko
+                <span style="font-size: 1rem; color: var(--text-muted);">/ processus</span>
+              </div>
               <ul class="bullet-check" style="margin-top: 0.5rem;">
-                <li><strong>Légèreté extrême :</strong> Rien à voir avec un thread système lourd (1 à 2 Mo en Java). Des millions de processus simultanés par machine.</li>
-                <li><strong>Ordonnancement préemptif :</strong> L'ordonnanceur alloue un quota d'opérations équitable : une boucle infinie ne bloque jamais le système.</li>
-                <li><strong>Tolérance aux pannes :</strong> Un crash est strictement confiné à son micro-processus (<em>philosophie « Let it crash »</em>).</li>
+                <li><strong>Légèreté extrême :</strong> Rien à voir avec un thread système lourd (1 à 2 Mo en Java). Des
+                  millions de processus simultanés par machine.</li>
+                <li><strong>Ordonnancement préemptif :</strong> L'ordonnanceur alloue un quota d'opérations équitable :
+                  une boucle infinie ne bloque jamais le système.</li>
+                <li><strong>Tolérance aux pannes :</strong> Un crash est strictement confiné à son micro-processus
+                  (<em>philosophie « Let it crash »</em>).</li>
               </ul>
             </div>
 
@@ -499,16 +563,20 @@
               </div>
               <h3>Zéro Mémoire Partagée</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
-                <li><strong>Zéro variable partagée :</strong> Deux processus ne partagent aucune adresse en mémoire vive.</li>
-                <li><strong>Adieu verrous et deadlocks :</strong> Sans mémoire partagée, les <code>mutex</code> et les accès concurrents conflictuels disparaissent.</li>
-                <li><strong>Communication par messages :</strong> Échanges asynchrones exclusifs par copie de données dans la boîte aux lettres du destinataire.</li>
+                <li><strong>Zéro variable partagée :</strong> Deux processus ne partagent aucune adresse en mémoire
+                  vive.</li>
+                <li><strong>Adieu verrous et deadlocks :</strong> Sans mémoire partagée, les <code>mutex</code> et les
+                  accès concurrents conflictuels disparaissent.</li>
+                <li><strong>Communication par messages :</strong> Échanges asynchrones exclusifs par copie de données
+                  dans la boîte aux lettres du destinataire.</li>
               </ul>
             </div>
           </div>
 
           <div class="summary-box" style="margin-top: 1.5rem;">
             <span>💬</span>
-            <span><strong>Règle d'or :</strong> « Ne pas communiquer en partageant de la mémoire, mais partager de la mémoire en communiquant. »</span>
+            <span><strong>Règle d'or :</strong> « Ne pas communiquer en partageant de la mémoire, mais partager de la
+              mémoire en communiquant. »</span>
           </div>
         </div>
 
@@ -524,13 +592,15 @@
         data-notes="• Prise de parole &amp; Transition : Merci. Je prends maintenant le relais pour vous plonger concrètement dans le code et les mécanismes essentiels du langage Elixir.&#10;• Objectif (10 min) : Parcourir les fondations syntaxiques et conceptuelles qui font d'Elixir un langage si singulier et productif.&#10;• Au programme : Le pattern matching, les structures de données, l'absence de classes objet remplacée par les Structs, le célèbre pipe operator, et enfin 4 pièges majeurs à éviter absolument quand on vient de Java ou Python.&#10;• Lancement : Commençons immédiatement par la base de tout en Elixir : l'opérateur = et le pattern matching.">
         <div class="slide-content">
           <div class="slide-hero">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem; width: 100%;">
+            <div
+              style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem; width: 100%;">
               <span class="pill-tag solid">PARTIE 1 — JALON 4</span>
               <span class="pill-tag gray">⏱ 10 min &bull; Slide 9/36</span>
             </div>
 
             <h1 class="slide-title-hero">Concepts Fondamentaux &amp; Code en Action</h1>
-            <div class="slide-subtitle-hero">Variables, filtrage par motif, types, fonctions, objets et flux (Durée : 10 min)</div>
+            <div class="slide-subtitle-hero">Variables, filtrage par motif, types, fonctions, objets et flux (Durée : 10
+              min)</div>
 
             <div class="grid-3" style="margin-top: 1.5rem; margin-bottom: 1.25rem; width: 100%; text-align: left;">
               <div class="x-card">
@@ -538,7 +608,9 @@
                   <span class="pill-tag gray">2.5 min</span>
                 </div>
                 <h3>Variables &amp; Pattern Matching</h3>
-                <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 0.35rem;">L'opérateur <code>=</code>, déstructuration instantanée, gestion d'erreurs et opérateur Pin <code>^</code>.</p>
+                <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 0.35rem;">L'opérateur
+                  <code>=</code>, déstructuration instantanée, gestion d'erreurs et opérateur Pin <code>^</code>.
+                </p>
               </div>
 
               <div class="x-card">
@@ -546,7 +618,8 @@
                   <span class="pill-tag gray">2 min</span>
                 </div>
                 <h3>Les Types de Base</h3>
-                <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 0.35rem;">Atoms, Tuples, Listes chaînées <code>[t|q]</code> et Maps associatives.</p>
+                <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 0.35rem;">Atoms, Tuples, Listes
+                  chaînées <code>[t|q]</code> et Maps associatives.</p>
               </div>
 
               <div class="x-card">
@@ -554,7 +627,8 @@
                   <span class="pill-tag gray">1 min</span>
                 </div>
                 <h3>Les Fonctions</h3>
-                <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 0.35rem;">Citoyennes de premier rang, fonctions anonymes, modules et notion d'arité.</p>
+                <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 0.35rem;">Citoyennes de premier
+                  rang, fonctions anonymes, modules et notion d'arité.</p>
               </div>
 
               <div class="x-card">
@@ -562,7 +636,8 @@
                   <span class="pill-tag gray">1.5 min</span>
                 </div>
                 <h3>Alternative aux Objets</h3>
-                <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 0.35rem;">Séparation stricte données/méthodes avec Structs et Modules immuables.</p>
+                <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 0.35rem;">Séparation stricte
+                  données/méthodes avec Structs et Modules immuables.</p>
               </div>
 
               <div class="x-card">
@@ -570,7 +645,8 @@
                   <span class="pill-tag gray">1 min</span>
                 </div>
                 <h3>Flux &amp; Pipe Operator <code>|&gt;</code></h3>
-                <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 0.35rem;">Chaînage limpide et transformation de données de haut en bas.</p>
+                <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 0.35rem;">Chaînage limpide et
+                  transformation de données de haut en bas.</p>
               </div>
 
               <div class="x-card">
@@ -578,13 +654,15 @@
                   <span class="pill-tag gray">2 min</span>
                 </div>
                 <h3>Pièges &amp; Philosophies</h3>
-                <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 0.35rem;">Immuabilité, « Let it crash », guillemets et disparition des boucles <code>for</code>/<code>while</code>.</p>
+                <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 0.35rem;">Immuabilité, « Let it
+                  crash », guillemets et disparition des boucles <code>for</code>/<code>while</code>.</p>
               </div>
             </div>
 
             <div class="summary-box">
               <span>🚀</span>
-              <span><strong>Code en action :</strong> 10 minutes d'immersion concrète dans les mécanismes syntaxiques et conceptuels d'Elixir.</span>
+              <span><strong>Code en action :</strong> 10 minutes d'immersion concrète dans les mécanismes syntaxiques et
+                conceptuels d'Elixir.</span>
             </div>
           </div>
         </div>
@@ -606,7 +684,8 @@
               <span class="pill-tag gray">⏱ 2.5 min &bull; Slide 10/36</span>
             </div>
             <h2 class="slide-title">Variables &amp; Pattern Matching : Le Signe = Réinventé</h2>
-            <div class="slide-subtitle">En Elixir, le signe = n'est pas une simple assignation, c'est un opérateur de filtrage par motif</div>
+            <div class="slide-subtitle">En Elixir, le signe = n'est pas une simple assignation, c'est un opérateur de
+              filtrage par motif</div>
           </header>
 
           <div class="split-code">
@@ -616,10 +695,14 @@
               </div>
               <h3>L'Équivalence &amp; la Déstructuration</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
-                <li><strong>Pas d'assignation classique :</strong> Le signe <code>=</code> agit comme une équation mathématique cherchant à faire correspondre gauche et droite.</li>
-                <li><strong>Liaison (binding) :</strong> Si une variable nue est à gauche (<code>x = 1</code>), Elixir lie la valeur à cette variable.</li>
-                <li><strong>Déstructuration directe :</strong> Extraction instantanée des sous-valeurs depuis des tuples ou structures (<code>{status, message}</code>).</li>
-                <li><strong>Gestion d'erreur native :</strong> Si le motif ne concorde pas, l'exécution s'interrompt avec une <code>MatchError</code>.</li>
+                <li><strong>Pas d'assignation classique :</strong> Le signe <code>=</code> agit comme une équation
+                  mathématique cherchant à faire correspondre gauche et droite.</li>
+                <li><strong>Liaison (binding) :</strong> Si une variable nue est à gauche (<code>x = 1</code>), Elixir
+                  lie la valeur à cette variable.</li>
+                <li><strong>Déstructuration directe :</strong> Extraction instantanée des sous-valeurs depuis des tuples
+                  ou structures (<code>{status, message}</code>).</li>
+                <li><strong>Gestion d'erreur native :</strong> Si le motif ne concorde pas, l'exécution s'interrompt
+                  avec une <code>MatchError</code>.</li>
               </ul>
             </div>
 
@@ -642,7 +725,8 @@ x = 1
 
           <div class="summary-box" style="margin-top: 1rem;">
             <span>🎯</span>
-            <span><strong>Règle d'or :</strong> Le signe <code>=</code> valide la forme des données et extrait les valeurs en une seule et unique opération.</span>
+            <span><strong>Règle d'or :</strong> Le signe <code>=</code> valide la forme des données et extrait les
+              valeurs en une seule et unique opération.</span>
           </div>
         </div>
 
@@ -663,7 +747,8 @@ x = 1
               <span class="pill-tag gray">⏱ 1 min &bull; Slide 11/36</span>
             </div>
             <h2 class="slide-title">L'Opérateur Pin (^) : Forcer le Test d'Égalité</h2>
-            <div class="slide-subtitle">Empêcher la réassignation d'une variable existante lors du filtrage par motif</div>
+            <div class="slide-subtitle">Empêcher la réassignation d'une variable existante lors du filtrage par motif
+            </div>
           </header>
 
           <div class="split-code">
@@ -673,10 +758,16 @@ x = 1
               </div>
               <h3>Le Verrouillage par Pin (^)</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
-                <li><strong>Rebinding par défaut :</strong> Si une variable existante apparaît à gauche d'un <code>=</code>, elle est réassignée par défaut.</li>
-                <li><strong>Rôle de l'opérateur Pin (<code>^</code>) :</strong> Préfixer une variable avec <code>^</code> force le test avec sa valeur existante.</li>
-                <li><strong>Refus d'assignation :</strong> L'opérateur interdit toute nouvelle liaison et bascule en mode comparaison pure.</li>
-                <li><strong>Assertion stricte :</strong> Si la valeur de droite ne coïncide pas exactement avec la valeur épinglée, Elixir lève une <code>MatchError</code>.</li>
+                <li><strong>Rebinding par défaut :</strong> Si une variable existante apparaît à gauche d'un
+                  <code>=</code>, elle est réassignée par défaut.
+                </li>
+                <li><strong>Rôle de l'opérateur Pin (<code>^</code>) :</strong> Préfixer une variable avec
+                  <code>^</code> force le test avec sa valeur existante.
+                </li>
+                <li><strong>Refus d'assignation :</strong> L'opérateur interdit toute nouvelle liaison et bascule en
+                  mode comparaison pure.</li>
+                <li><strong>Assertion stricte :</strong> Si la valeur de droite ne coïncide pas exactement avec la
+                  valeur épinglée, Elixir lève une <code>MatchError</code>.</li>
               </ul>
             </div>
 
@@ -697,7 +788,8 @@ x = 1
 
           <div class="summary-box" style="margin-top: 1rem;">
             <span>📌</span>
-            <span><strong>Principe :</strong> Sans <code>^</code>, <code>x = 2</code> écrase la liaison ; avec <code>^x = 2</code>, on teste si la variable vaut bien 2.</span>
+            <span><strong>Principe :</strong> Sans <code>^</code>, <code>x = 2</code> écrase la liaison ; avec
+              <code>^x = 2</code>, on teste si la variable vaut bien 2.</span>
           </div>
         </div>
 
@@ -728,10 +820,15 @@ x = 1
               </div>
               <h3>Symboles &amp; Paires</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
-                <li><strong>Typage dynamique fort :</strong> Vérifié au runtime sans conversion implicite inattendue.</li>
-                <li><strong>Les Atoms (<code>:ok</code>, <code>:error</code>) :</strong> Constantes dont le nom est leur propre valeur, ultra-légères en mémoire.</li>
-                <li><strong>Les Tuples (<code>{...}</code>) :</strong> Structures contiguës à taille fixe, idéales pour regrouper les retours de fonctions.</li>
-                <li><strong>Extraction propre :</strong> Principalement lue via Pattern Matching, ou ponctuellement via <code>elem(tuple, index)</code>.</li>
+                <li><strong>Typage dynamique fort :</strong> Vérifié au runtime sans conversion implicite inattendue.
+                </li>
+                <li><strong>Les Atoms (<code>:ok</code>, <code>:error</code>) :</strong> Constantes dont le nom est leur
+                  propre valeur, ultra-légères en mémoire.</li>
+                <li><strong>Les Tuples (<code>{...}</code>) :</strong> Structures contiguës à taille fixe, idéales pour
+                  regrouper les retours de fonctions.</li>
+                <li><strong>Extraction propre :</strong> Principalement lue via Pattern Matching, ou ponctuellement via
+                  <code>elem(tuple, index)</code>.
+                </li>
               </ul>
             </div>
 
@@ -755,7 +852,8 @@ nom_direct = elem(utilisateur, 1) # => "Jean"</code></pre>
 
           <div class="summary-box" style="margin-top: 1rem;">
             <span>💡</span>
-            <span><strong>Convention universelle :</strong> Le standard Elixir retourne presque toujours <code>{:ok, resultat}</code> en cas de succès et <code>{:error, raison}</code> en cas d'échec.</span>
+            <span><strong>Convention universelle :</strong> Le standard Elixir retourne presque toujours
+              <code>{:ok, resultat}</code> en cas de succès et <code>{:error, raison}</code> en cas d'échec.</span>
           </div>
         </div>
 
@@ -786,10 +884,14 @@ nom_direct = elem(utilisateur, 1) # => "Jean"</code></pre>
               </div>
               <h3>Listes vs Dictionnaires</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
-                <li><strong>Listes chaînées (<code>[...]</code>) :</strong> Ce ne sont PAS des tableaux indexés, mais des listes récursives Tête / Queue.</li>
-                <li><strong>Décomposition <code>[tete | queue]</code> :</strong> Isole le premier élément pour des traitements récursifs très rapides.</li>
-                <li><strong>Ajout en tête O(1) :</strong> L'ajout <code>[0 | liste]</code> est instantané grâce au partage structurel.</li>
-                <li><strong>Maps (<code>%{...}</code>) :</strong> Recherche rapide, accès par point <code>map.cle</code> et pattern matching.</li>
+                <li><strong>Listes chaînées (<code>[...]</code>) :</strong> Ce ne sont PAS des tableaux indexés, mais
+                  des listes récursives Tête / Queue.</li>
+                <li><strong>Décomposition <code>[tete | queue]</code> :</strong> Isole le premier élément pour des
+                  traitements récursifs très rapides.</li>
+                <li><strong>Ajout en tête O(1) :</strong> L'ajout <code>[0 | liste]</code> est instantané grâce au
+                  partage structurel.</li>
+                <li><strong>Maps (<code>%{...}</code>) :</strong> Recherche rapide, accès par point <code>map.cle</code>
+                  et pattern matching.</li>
               </ul>
             </div>
 
@@ -818,7 +920,8 @@ map.age              # => 30 (si la clé est un atom)
 
           <div class="summary-box" style="margin-top: 1rem;">
             <span>📦</span>
-            <span><strong>À retenir :</strong> Les listes chaînées s'alimentent toujours par la tête ; les maps fournissent la flexibilité clé/valeur.</span>
+            <span><strong>À retenir :</strong> Les listes chaînées s'alimentent toujours par la tête ; les maps
+              fournissent la flexibilité clé/valeur.</span>
           </div>
         </div>
 
@@ -839,7 +942,8 @@ map.age              # => 30 (si la clé est un atom)
               <span class="pill-tag gray">⏱ 1 min &bull; Slide 14/36</span>
             </div>
             <h2 class="slide-title">Les Fonctions : Citoyennes de Premier Rang</h2>
-            <div class="slide-subtitle">Fonctions anonymes, fonctions nommées et identification stricte par nom et arité</div>
+            <div class="slide-subtitle">Fonctions anonymes, fonctions nommées et identification stricte par nom et arité
+            </div>
           </header>
 
           <div class="split-code">
@@ -849,10 +953,15 @@ map.age              # => 30 (si la clé est un atom)
               </div>
               <h3>Définition &amp; Identification</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
-                <li><strong>Citoyennes de 1er rang :</strong> Stockables dans des variables, transmissibles comme arguments ou retours.</li>
-                <li><strong>Notion d'arité (<code>nom/arité</code>) :</strong> Une fonction est strictement caractérisée par son nom ET son nombre d'arguments (<code>add/2</code> ≠ <code>add/3</code>).</li>
-                <li><strong>Fonctions anonymes :</strong> Définies avec <code>fn -&gt; ... end</code> et appelées impérativement avec un point <code>.(args)</code>.</li>
-                <li><strong>Fonctions nommées :</strong> Résident au sein d'un <code>defmodule</code> (syntaxe <code>do...end</code> ou <code>do: ...</code>).</li>
+                <li><strong>Citoyennes de 1er rang :</strong> Stockables dans des variables, transmissibles comme
+                  arguments ou retours.</li>
+                <li><strong>Notion d'arité (<code>nom/arité</code>) :</strong> Une fonction est strictement caractérisée
+                  par son nom ET son nombre d'arguments (<code>add/2</code> ≠ <code>add/3</code>).</li>
+                <li><strong>Fonctions anonymes :</strong> Définies avec <code>fn -&gt; ... end</code> et appelées
+                  impérativement avec un point <code>.(args)</code>.</li>
+                <li><strong>Fonctions nommées :</strong> Résident au sein d'un <code>defmodule</code> (syntaxe
+                  <code>do...end</code> ou <code>do: ...</code>).
+                </li>
               </ul>
             </div>
 
@@ -879,7 +988,8 @@ Math.sub(10, 5) # => 5</code></pre>
 
           <div class="summary-box" style="margin-top: 1rem;">
             <span>⚡</span>
-            <span><strong>Convention :</strong> En Elixir, on ne parle jamais de la fonction <code>add</code>, mais toujours de <code>Math.add/2</code>.</span>
+            <span><strong>Convention :</strong> En Elixir, on ne parle jamais de la fonction <code>add</code>, mais
+              toujours de <code>Math.add/2</code>.</span>
           </div>
         </div>
 
@@ -900,7 +1010,8 @@ Math.sub(10, 5) # => 5</code></pre>
               <span class="pill-tag gray">⏱ 1.5 min &bull; Slide 15/36</span>
             </div>
             <h2 class="slide-title">Structs &amp; Modules : Séparer Données et Comportement</h2>
-            <div class="slide-subtitle">En l'absence de classes objet, découpler l'état (Structs) des transformations (Modules)</div>
+            <div class="slide-subtitle">En l'absence de classes objet, découpler l'état (Structs) des transformations
+              (Modules)</div>
           </header>
 
           <div class="split-code">
@@ -910,10 +1021,14 @@ Math.sub(10, 5) # => 5</code></pre>
               </div>
               <h3>Pas d'Encapsulation Mutable</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
-                <li><strong>Rupture avec la POO :</strong> En Elixir, on ne regroupe pas données et méthodes au sein d'une même classe.</li>
-                <li><strong>Les Structs (<code>defstruct</code>) :</strong> Maps typées et nommées définissant la structure de données avec des valeurs par défaut.</li>
-                <li><strong>Les Modules (<code>defmodule</code>) :</strong> Fonctions métier pures qui reçoivent les données et retournent une nouvelle copie.</li>
-                <li><strong>Immuabilité stricte :</strong> <code>%&#123;user | age: age + 1&#125;</code> renvoie une nouvelle version clonée sans altérer l'original.</li>
+                <li><strong>Rupture avec la POO :</strong> En Elixir, on ne regroupe pas données et méthodes au sein
+                  d'une même classe.</li>
+                <li><strong>Les Structs (<code>defstruct</code>) :</strong> Maps typées et nommées définissant la
+                  structure de données avec des valeurs par défaut.</li>
+                <li><strong>Les Modules (<code>defmodule</code>) :</strong> Fonctions métier pures qui reçoivent les
+                  données et retournent une nouvelle copie.</li>
+                <li><strong>Immuabilité stricte :</strong> <code>%&#123;user | age: age + 1&#125;</code> renvoie une
+                  nouvelle version clonée sans altérer l'original.</li>
               </ul>
             </div>
 
@@ -940,7 +1055,8 @@ jean_plus_vieux = User.grandir(jean)
 
           <div class="summary-box" style="margin-top: 1rem;">
             <span>🧩</span>
-            <span><strong>Formule clé :</strong> Données pures (<code>Struct</code>) + Fonctions de transformation (<code>Module</code>) = Code prévisible et sans effets de bord.</span>
+            <span><strong>Formule clé :</strong> Données pures (<code>Struct</code>) + Fonctions de transformation
+              (<code>Module</code>) = Code prévisible et sans effets de bord.</span>
           </div>
         </div>
 
@@ -961,7 +1077,8 @@ jean_plus_vieux = User.grandir(jean)
               <span class="pill-tag gray">⏱ 1 min &bull; Slide 16/36</span>
             </div>
             <h2 class="slide-title">Le Pipe Operator (|&gt;) : L'Élégance des Flux</h2>
-            <div class="slide-subtitle">Transformer les imbrications de parenthèses en un pipeline limpide et naturel</div>
+            <div class="slide-subtitle">Transformer les imbrications de parenthèses en un pipeline limpide et naturel
+            </div>
           </header>
 
           <div class="split-code">
@@ -971,10 +1088,15 @@ jean_plus_vieux = User.grandir(jean)
               </div>
               <h3>Lisibilité &amp; Composition de Flux</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
-                <li><strong>Mécanisme :</strong> L'opérateur <code>|&gt;</code> injecte le résultat de gauche comme <strong>premier argument</strong> de la fonction de droite.</li>
-                <li><strong>Fin des poupées russes :</strong> Supprime les imbrications illisibles de l'intérieur vers l'extérieur <code>f(g(h(x)))</code>.</li>
-                <li><strong>Sens de lecture naturel :</strong> Le flux se lit de haut en bas, comme une véritable chaîne de transformation industrielle.</li>
-                <li><strong>Fondement de Phoenix :</strong> C'est ce mécanisme exact qui orchestre le passage des requêtes HTTP à travers les Plugs.</li>
+                <li><strong>Mécanisme :</strong> L'opérateur <code>|&gt;</code> injecte le résultat de gauche comme
+                  <strong>premier argument</strong> de la fonction de droite.
+                </li>
+                <li><strong>Fin des poupées russes :</strong> Supprime les imbrications illisibles de l'intérieur vers
+                  l'extérieur <code>f(g(h(x)))</code>.</li>
+                <li><strong>Sens de lecture naturel :</strong> Le flux se lit de haut en bas, comme une véritable chaîne
+                  de transformation industrielle.</li>
+                <li><strong>Fondement de Phoenix :</strong> C'est ce mécanisme exact qui orchestre le passage des
+                  requêtes HTTP à travers les Plugs.</li>
               </ul>
             </div>
 
@@ -996,7 +1118,8 @@ Enum.sum(Enum.filter(1..10, fn x -> rem(x, 2) == 0 end))
 
           <div class="summary-box" style="margin-top: 1rem;">
             <span>💧</span>
-            <span><strong>Équation de lisibilité :</strong> <code>donnée |&gt; étape_1() |&gt; étape_2() |&gt; résultat_final</code></span>
+            <span><strong>Équation de lisibilité :</strong>
+              <code>donnée |&gt; étape_1() |&gt; étape_2() |&gt; résultat_final</code></span>
           </div>
         </div>
 
@@ -1027,7 +1150,8 @@ Enum.sum(Enum.filter(1..10, fn x -> rem(x, 2) == 0 end))
               </div>
               <h3>Immuabilité Oubliée</h3>
               <ul class="bullet-check" style="margin-top: 0.5rem; font-size: 0.9rem;">
-                <li><strong>Perte du résultat :</strong> Modifier une liste sans réassigner la valeur entraîne la perte immédiate du calcul.</li>
+                <li><strong>Perte du résultat :</strong> Modifier une liste sans réassigner la valeur entraîne la perte
+                  immédiate du calcul.</li>
                 <li><strong>Zéro mutation :</strong> Aucune méthode ne modifie l'objet en mémoire sur place.</li>
               </ul>
             </div>
@@ -1039,7 +1163,8 @@ Enum.sum(Enum.filter(1..10, fn x -> rem(x, 2) == 0 end))
               <h3>« Let it crash »</h3>
               <ul class="bullet-check" style="margin-top: 0.5rem; font-size: 0.9rem;">
                 <li><strong>Pas de try/catch :</strong> On n'encapsule pas tout dans des blocs d'exception lourds.</li>
-                <li><strong>Superviseur :</strong> On laisse le processus planter ; il est réinitialisé dans un état propre en microsecondes.</li>
+                <li><strong>Superviseur :</strong> On laisse le processus planter ; il est réinitialisé dans un état
+                  propre en microsecondes.</li>
               </ul>
             </div>
 
@@ -1050,7 +1175,9 @@ Enum.sum(Enum.filter(1..10, fn x -> rem(x, 2) == 0 end))
               <h3>Guillemets Doubles vs Simples</h3>
               <ul class="bullet-check" style="margin-top: 0.5rem; font-size: 0.9rem;">
                 <li><strong><code>"texte"</code> :</strong> String binaire UTF-8 classique (standard Elixir).</li>
-                <li><strong><code>'texte'</code> :</strong> Charlist Erlang (liste d'entiers ASCII <code>[104, 101, ...]</code>).</li>
+                <li><strong><code>'texte'</code> :</strong> Charlist Erlang (liste d'entiers ASCII
+                  <code>[104, 101, ...]</code>).
+                </li>
               </ul>
             </div>
 
@@ -1060,15 +1187,19 @@ Enum.sum(Enum.filter(1..10, fn x -> rem(x, 2) == 0 end))
               </div>
               <h3>Adieu while &amp; for</h3>
               <ul class="bullet-check" style="margin-top: 0.5rem; font-size: 0.9rem;">
-                <li><strong>Pas de compteurs mutables :</strong> Les boucles traditionnelles avec variables incrémentées sont impossibles.</li>
-                <li><strong>Transformations pures :</strong> Tout se gère par <code>Enum.map</code>, <code>Enum.reduce</code> ou récursion.</li>
+                <li><strong>Pas de compteurs mutables :</strong> Les boucles traditionnelles avec variables incrémentées
+                  sont impossibles.</li>
+                <li><strong>Transformations pures :</strong> Tout se gère par <code>Enum.map</code>,
+                  <code>Enum.reduce</code> ou récursion.
+                </li>
               </ul>
             </div>
           </div>
 
           <div class="summary-box" style="margin-top: 1.5rem;">
             <span>🧠</span>
-            <span><strong>Mindset Elixir :</strong> L'immuabilité et la supervision changent radicalement la façon d'écrire, de paralléliser et de fiabiliser un logiciel.</span>
+            <span><strong>Mindset Elixir :</strong> L'immuabilité et la supervision changent radicalement la façon
+              d'écrire, de paralléliser et de fiabiliser un logiciel.</span>
           </div>
         </div>
 
@@ -1084,51 +1215,62 @@ Enum.sum(Enum.filter(1..10, fn x -> rem(x, 2) == 0 end))
         data-notes="• Prise de parole &amp; Cadrage (1 min) : Merci. Nous abordons maintenant la deuxième grande partie consacrée au framework Phoenix, pour une durée de 34 minutes.&#10;• Pourquoi Phoenix : Nous avons vu les fondations exceptionnelles d'Elixir et de la BEAM. Phoenix est l'outil qui met toute cette puissance au service du web moderne.&#10;• Au programme : Comprendre pourquoi les architectures web traditionnelles s'essoufflent, explorer le moteur Plug et les Contextes métier, comparer le rendu Phoenix face à Thymeleaf, puis plonger dans le code avec LiveView et le temps réel.&#10;• Lancement : Démarrons tout de suite en nous posant la question essentielle : Pourquoi créer Phoenix ?">
         <div class="slide-content">
           <div class="slide-hero">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem; width: 100%;">
+            <div
+              style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem; width: 100%;">
               <span class="pill-tag solid">PARTIE 2 : ARCHITECTURE WEB</span>
               <span class="pill-tag gray">⏱ 1 min &bull; Slide 18/36</span>
             </div>
 
             <h1 class="slide-title-hero">Framework Phoenix &amp; Temps Réel</h1>
-            <div class="slide-subtitle-hero">L'architecture web haute performance et temps réel propulsée par la BEAM (Durée : 34 min)</div>
+            <div class="slide-subtitle-hero">L'architecture web haute performance et temps réel propulsée par la BEAM
+              (Durée : 34 min)</div>
 
             <div class="grid-4" style="margin-top: 1.5rem; margin-bottom: 1.25rem; width: 100%; text-align: left;">
               <div class="x-card featured">
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
-                  <span class="pill-tag solid">3 min</span>
+                <div
+                  style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
+                  <span class="pill-tag solid">Jalon 1</span>
                 </div>
                 <h3>Pourquoi Phoenix ?</h3>
-                <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 0.5rem;">Rupture avec le modèle requête/réponse éphémère et adoption du modèle d'acteurs pour connexions persistantes.</p>
+                <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 0.5rem;">Rupture avec le modèle
+                  requête/réponse éphémère et adoption du modèle d'acteurs pour connexions persistantes.</p>
               </div>
 
               <div class="x-card">
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
-                  <span class="pill-tag gray">5 min</span>
+                <div
+                  style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
+                  <span class="pill-tag gray">Jalon 2</span>
                 </div>
                 <h3>Architecture Interne &amp; Découplage</h3>
-                <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 0.5rem;">Le contrat Plug comme pipeline de fonctions pures et l'isolation métier via les Contexts Phoenix.</p>
+                <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 0.5rem;">Le contrat Plug comme
+                  pipeline de fonctions pures et l'isolation métier via les Contexts Phoenix.</p>
               </div>
 
               <div class="x-card">
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
-                  <span class="pill-tag gray">3 min</span>
+                <div
+                  style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
+                  <span class="pill-tag gray">Jalon 3</span>
                 </div>
                 <h3>Modèle de Rendu Réactif</h3>
-                <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 0.5rem;">Comparatif avec Thymeleaf/SSR classique et compilation de gabarits HEEx à différentiel binaire.</p>
+                <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 0.5rem;">Comparatif avec
+                  Thymeleaf/SSR classique et compilation de gabarits HEEx à différentiel binaire.</p>
               </div>
 
               <div class="x-card">
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
-                  <span class="pill-tag gray">10 min</span>
+                <div
+                  style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
+                  <span class="pill-tag gray">Jalon 4</span>
                 </div>
                 <h3>Routage, Contrôleurs &amp; LiveView</h3>
-                <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 0.5rem;">Pipelines HTTP, APIs REST immuables, collaboration temps réel sur WebSocket et matrice décisionnelle.</p>
+                <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 0.5rem;">Pipelines HTTP, APIs REST
+                  immuables, collaboration temps réel sur WebSocket et matrice décisionnelle.</p>
               </div>
             </div>
 
             <div class="summary-box">
               <span>⚡</span>
-              <span><strong>Formule clé :</strong> 34 minutes pour maîtriser l'architecture du framework Phoenix et la révolution LiveView.</span>
+              <span><strong>Formule clé :</strong> 34 minutes pour maîtriser l'architecture du framework Phoenix et la
+                révolution LiveView.</span>
             </div>
           </div>
         </div>
@@ -1160,10 +1302,15 @@ Enum.sum(Enum.filter(1..10, fn x -> rem(x, 2) == 0 end))
               </div>
               <h3>Quand le Web passe du « Document » à « L'État Persistant »</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
-                <li><strong>Modèle historique « Éphémère » :</strong> Le Web a été pensé pour des cycles courts : Requête &rarr; Réponse &rarr; Fermeture.</li>
-                <li><strong>Nouveaux usages « Vivants » :</strong> Chats, tableaux de bord partagés, notifications et synchronisation collaborative exigent des connexions ouvertes en continu (WebSockets).</li>
-                <li><strong>Le piège du Thread OS :</strong> Assigner un thread système lourd (1 à 8 Mo de RAM) à chaque utilisateur juste pour attendre passivement un événement sature immédiatement la mémoire.</li>
-                <li><strong>La fuite en avant d'infrastructure :</strong> Obligation d'empiler des briques externes (Redis Pub/Sub, workers, brokers) pour relier des serveurs devenus incapables de se parler directement.</li>
+                <li><strong>Modèle historique « Éphémère » :</strong> Le Web a été pensé pour des cycles courts :
+                  Requête &rarr; Réponse &rarr; Fermeture.</li>
+                <li><strong>Nouveaux usages « Vivants » :</strong> Chats, tableaux de bord partagés, notifications et
+                  synchronisation collaborative exigent des connexions ouvertes en continu (WebSockets).</li>
+                <li><strong>Le piège du Thread OS :</strong> Assigner un thread système lourd (1 à 8 Mo de RAM) à chaque
+                  utilisateur juste pour attendre passivement un événement sature immédiatement la mémoire.</li>
+                <li><strong>La fuite en avant d'infrastructure :</strong> Obligation d'empiler des briques externes
+                  (Redis Pub/Sub, workers, brokers) pour relier des serveurs devenus incapables de se parler
+                  directement.</li>
               </ul>
             </div>
 
@@ -1173,17 +1320,22 @@ Enum.sum(Enum.filter(1..10, fn x -> rem(x, 2) == 0 end))
               </div>
               <h3>Concurrence Native &amp; Tolérance aux Pannes</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
-                <li><strong>Un acteur par connexion :</strong> Chaque client connecté est un micro-processus BEAM isolé pesant à peine ~2 Ko en mémoire.</li>
-                <li><strong>Attente passive à coût zéro :</strong> Un processus au repos ne consomme aucun cycle CPU et s'éveille uniquement lorsqu'un message lui parvient.</li>
-                <li><strong>Réseau distribué intégré :</strong> Le moteur de diffusion (Pub/Sub) fonctionne nativement entre les nœuds de la machine virtuelle, sans avoir besoin d'un cluster Redis dédié.</li>
-                <li><strong>Zéro effet de contagion :</strong> L'erreur d'un utilisateur n'impacte jamais la connexion des autres clients grâce à l'isolation stricte des acteurs.</li>
+                <li><strong>Un acteur par connexion :</strong> Chaque client connecté est un micro-processus BEAM isolé
+                  pesant à peine ~2 Ko en mémoire.</li>
+                <li><strong>Attente passive à coût zéro :</strong> Un processus au repos ne consomme aucun cycle CPU et
+                  s'éveille uniquement lorsqu'un message lui parvient.</li>
+                <li><strong>Réseau distribué intégré :</strong> Le moteur de diffusion (Pub/Sub) fonctionne nativement
+                  entre les nœuds de la machine virtuelle, sans avoir besoin d'un cluster Redis dédié.</li>
+                <li><strong>Zéro effet de contagion :</strong> L'erreur d'un utilisateur n'impacte jamais la connexion
+                  des autres clients grâce à l'isolation stricte des acteurs.</li>
               </ul>
             </div>
           </div>
 
           <div class="summary-box" style="margin-top: 1.5rem;">
             <span>💡</span>
-            <span><strong>Clé de voûte :</strong> Phoenix a été pensé dès le premier jour pour un Web où chaque utilisateur maintient un lien persistant avec le serveur.</span>
+            <span><strong>Clé de voûte :</strong> Phoenix a été pensé dès le premier jour pour un Web où chaque
+              utilisateur maintient un lien persistant avec le serveur.</span>
           </div>
         </div>
 
@@ -1214,9 +1366,15 @@ Enum.sum(Enum.filter(1..10, fn x -> rem(x, 2) == 0 end))
               </div>
               <h3>Une Requête = Une Donnée Immuable</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
-                <li><strong>Spécification unifiée :</strong> Plug est la brique minimale entre le serveur HTTP et Phoenix (l'équivalent de Rack en Ruby ou des Servlets Java).</li>
-                <li><strong>L'état encapsulé (<code>%Plug.Conn{}</code>) :</strong> Une structure de données unique et immuable contenant l'entrée (headers, body, session) et la sortie en construction (status, réponse).</li>
-                <li><strong>Composition par tuyaux :</strong> Pas d'effets de bord cachés ni d'objets request/response mutables séparés ; la connexion traverse une suite de fonctions pures : <code>conn |&gt; plug_1 |&gt; plug_2</code>.</li>
+                <li><strong>Spécification unifiée :</strong> Plug est la brique minimale entre le serveur HTTP et
+                  Phoenix (l'équivalent de Rack en Ruby ou des Servlets Java).</li>
+                <li><strong>L'état encapsulé (<code>%Plug.Conn{}</code>) :</strong> Une structure de données unique et
+                  immuable contenant l'entrée (headers, body, session) et la sortie en construction (status, réponse).
+                </li>
+                <li><strong>Composition par tuyaux :</strong> Pas d'effets de bord cachés ni d'objets request/response
+                  mutables séparés ; la connexion traverse une suite de fonctions pures :
+                  <code>conn |&gt; plug_1 |&gt; plug_2</code>.
+                </li>
               </ul>
             </div>
 
@@ -1240,7 +1398,8 @@ Enum.sum(Enum.filter(1..10, fn x -> rem(x, 2) == 0 end))
 
           <div class="summary-box" style="margin-top: 1.5rem;">
             <span>🔌</span>
-            <span><strong>Principe directeur :</strong> Dans Phoenix, une application web n'est pas un graphe d'objets complexes, mais une fonction mathématique f(conn) = conn.</span>
+            <span><strong>Principe directeur :</strong> Dans Phoenix, une application web n'est pas un graphe d'objets
+              complexes, mais une fonction mathématique f(conn) = conn.</span>
           </div>
         </div>
 
@@ -1271,9 +1430,12 @@ Enum.sum(Enum.filter(1..10, fn x -> rem(x, 2) == 0 end))
               </div>
               <h3>Le Couplage Web &amp; Modèles</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
-                <li><strong>Modèles obèses (Fat Models) :</strong> Règles de gestion, validations et requêtes SQL souvent mélangées aux contrôleurs web.</li>
-                <li><strong>Dépendance au protocole :</strong> Impossible de tester une règle de calcul sans simuler une session ou un contrôleur HTTP.</li>
-                <li><strong>Dette technique rapide :</strong> À mesure que l'application grandit, le code métier devient indémêlable du framework.</li>
+                <li><strong>Modèles obèses (Fat Models) :</strong> Règles de gestion, validations et requêtes SQL
+                  souvent mélangées aux contrôleurs web.</li>
+                <li><strong>Dépendance au protocole :</strong> Impossible de tester une règle de calcul sans simuler une
+                  session ou un contrôleur HTTP.</li>
+                <li><strong>Dette technique rapide :</strong> À mesure que l'application grandit, le code métier devient
+                  indémêlable du framework.</li>
               </ul>
             </div>
 
@@ -1283,16 +1445,21 @@ Enum.sum(Enum.filter(1..10, fn x -> rem(x, 2) == 0 end))
               </div>
               <h3>Frontières Déclaratives (DDD-lite)</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
-                <li><strong>Séparation explicite :</strong> Deux dossiers distincts dans le projet — <code>lib/mon_app</code> (le métier pur) et <code>lib/mon_app_web</code> (l'interface utilisateur).</li>
-                <li><strong>API publiques internes :</strong> Les Contextes sont des modules Elixir exposant des fonctions métier claires (ex: <code>Accounts</code>, <code>Expenses</code>).</li>
-                <li><strong>Indépendance totale :</strong> La logique de calcul s'exécute de la même manière, qu'elle soit appelée par une requête HTTP, un canal temps réel ou un script CLI.</li>
+                <li><strong>Séparation explicite :</strong> Deux dossiers distincts dans le projet —
+                  <code>lib/mon_app</code> (le métier pur) et <code>lib/mon_app_web</code> (l'interface utilisateur).
+                </li>
+                <li><strong>API publiques internes :</strong> Les Contextes sont des modules Elixir exposant des
+                  fonctions métier claires (ex: <code>Accounts</code>, <code>Expenses</code>).</li>
+                <li><strong>Indépendance totale :</strong> La logique de calcul s'exécute de la même manière, qu'elle
+                  soit appelée par une requête HTTP, un canal temps réel ou un script CLI.</li>
               </ul>
             </div>
           </div>
 
           <div class="summary-box" style="margin-top: 1.5rem;">
             <span>🏛️</span>
-            <span><strong>Règle d'or architecturale :</strong> L'interface web n'est qu'un adaptateur de présentation au-dessus de votre domaine applicatif.</span>
+            <span><strong>Règle d'or architecturale :</strong> L'interface web n'est qu'un adaptateur de présentation
+              au-dessus de votre domaine applicatif.</span>
           </div>
         </div>
 
@@ -1323,9 +1490,12 @@ Enum.sum(Enum.filter(1..10, fn x -> rem(x, 2) == 0 end))
               </div>
               <h3>Concaténation Statique par Requête</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
-                <li><strong>Modèle synchrone :</strong> Chaque interaction utilisateur impose une nouvelle requête HTTP et le renvoi complet de l'arbre HTML.</li>
-                <li><strong>Rupture d'expérience :</strong> Latence perceptible, rechargement complet de la page (<em>flash blanc</em>).</li>
-                <li><strong>Impasse de l'interactivité :</strong> Pour rendre un composant dynamique, obligation d'abandonner Thymeleaf, de monter une API REST et d'ajouter un framework JS lourd (React/Vue).</li>
+                <li><strong>Modèle synchrone :</strong> Chaque interaction utilisateur impose une nouvelle requête HTTP
+                  et le renvoi complet de l'arbre HTML.</li>
+                <li><strong>Rupture d'expérience :</strong> Latence perceptible, rechargement complet de la page
+                  (<em>flash blanc</em>).</li>
+                <li><strong>Impasse de l'interactivité :</strong> Pour rendre un composant dynamique, obligation
+                  d'abandonner Thymeleaf, de monter une API REST et d'ajouter un framework JS lourd (React/Vue).</li>
               </ul>
             </div>
 
@@ -1335,16 +1505,20 @@ Enum.sum(Enum.filter(1..10, fn x -> rem(x, 2) == 0 end))
               </div>
               <h3>Compilation de Gabarits &amp; Diffs Chirurgicaux</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
-                <li><strong>Templates compilés :</strong> À la compilation, Phoenix distingue les fragments statiques (HTML fixe) des parties variables.</li>
-                <li><strong>Économie de bande passante :</strong> Lorsqu'une donnée change, Phoenix n'envoie ni une nouvelle page, ni un gros JSON : uniquement les quelques octets modifiés.</li>
-                <li><strong>Simplicité préservée :</strong> Le confort de développement du rendu serveur (SSR) sans la complexité d'une SPA JavaScript cliente.</li>
+                <li><strong>Templates compilés :</strong> À la compilation, Phoenix distingue les fragments statiques
+                  (HTML fixe) des parties variables.</li>
+                <li><strong>Économie de bande passante :</strong> Lorsqu'une donnée change, Phoenix n'envoie ni une
+                  nouvelle page, ni un gros JSON : uniquement les quelques octets modifiés.</li>
+                <li><strong>Simplicité préservée :</strong> Le confort de développement du rendu serveur (SSR) sans la
+                  complexité d'une SPA JavaScript cliente.</li>
               </ul>
             </div>
           </div>
 
           <div class="summary-box" style="margin-top: 1.5rem;">
             <span>⚡</span>
-            <span><strong>Comparatif clé :</strong> Thymeleaf renvoie des blocs HTML complets à chaque clic ; Phoenix maintient une vue vivante et n'envoie que les deltas de texte.</span>
+            <span><strong>Comparatif clé :</strong> Thymeleaf renvoie des blocs HTML complets à chaque clic ; Phoenix
+              maintient une vue vivante et n'envoie que les deltas de texte.</span>
           </div>
         </div>
 
@@ -1365,7 +1539,8 @@ Enum.sum(Enum.filter(1..10, fn x -> rem(x, 2) == 0 end))
               <span class="pill-tag gray">⏱ 2 min 30 &bull; Slide 23/36</span>
             </div>
             <h2 class="slide-title">Le Routage Phoenix : Scopes, Pipelines &amp; Live Sessions</h2>
-            <div class="slide-subtitle">Coexistence native du Web classique, des APIs REST et des tunnels temps réel</div>
+            <div class="slide-subtitle">Coexistence native du Web classique, des APIs REST et des tunnels temps réel
+            </div>
           </header>
 
           <div class="split-code">
@@ -1375,10 +1550,14 @@ Enum.sum(Enum.filter(1..10, fn x -> rem(x, 2) == 0 end))
               </div>
               <h3>Des flux étanches et composables</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
-                <li><strong>Pipelines modulaires :</strong> <code>:browser</code> empile la gestion de session et la protection CSRF ; <code>:api</code> traite du JSON stateless pur.</li>
-                <li><strong>Scopes hiérarchiques :</strong> Découpage explicite entre routes publiques, zone authentifiée et API externe <code>/api</code>.</li>
-                <li><strong>Sécurisation live_session :</strong> La directive <code>on_mount</code> (<code>ensure_authenticated</code>) verrouille l'accès avant l'ouverture du canal WebSocket.</li>
-                <li><strong>Vérification à la compilation :</strong> Le sigil de route vérifié <code>~p</code> élimine tout risque d'URLs cassées au runtime.</li>
+                <li><strong>Pipelines modulaires :</strong> <code>:browser</code> empile la gestion de session et la
+                  protection CSRF ; <code>:api</code> traite du JSON stateless pur.</li>
+                <li><strong>Scopes hiérarchiques :</strong> Découpage explicite entre routes publiques, zone
+                  authentifiée et API externe <code>/api</code>.</li>
+                <li><strong>Sécurisation live_session :</strong> La directive <code>on_mount</code>
+                  (<code>ensure_authenticated</code>) verrouille l'accès avant l'ouverture du canal WebSocket.</li>
+                <li><strong>Vérification à la compilation :</strong> Le sigil de route vérifié <code>~p</code> élimine
+                  tout risque d'URLs cassées au runtime.</li>
               </ul>
             </div>
 
@@ -1423,7 +1602,8 @@ end</code></pre>
 
           <div class="summary-box" style="margin-top: 1.5rem;">
             <span>🚦</span>
-            <span><strong>Principe directeur :</strong> Un seul fichier pour gouverner tout le trafic : pages HTML, endpoints REST et applications LiveView.</span>
+            <span><strong>Principe directeur :</strong> Un seul fichier pour gouverner tout le trafic : pages HTML,
+              endpoints REST et applications LiveView.</span>
           </div>
         </div>
 
@@ -1435,7 +1615,8 @@ end</code></pre>
       <!-- ==========================================
            SLIDE 24 : CONTRÔLEURS STANDARD & REST
            ========================================== -->
-      <section class="slide" data-slide="24" data-title="Contrôleurs Standard : Fonctions Pures &amp; Algorithmique Métier"
+      <section class="slide" data-slide="24"
+        data-title="Contrôleurs Standard : Fonctions Pures &amp; Algorithmique Métier"
         data-notes="• Cas d'usage (2 min 30) : Voici le contrôleur réel calculant les remboursements optimisés entre colocataires.&#10;• Le pattern matching imbriqué : Admirez la lisibilité : on extrait l'identifiant, on tente de récupérer le wallet, et on calcule l'équilibrage.&#10;• Séparation des responsabilités : Le contrôleur ne fait aucun calcul mathématique lui-même. Il sollicite le contexte métier Expenses.&#10;• Rendu JSON : En cas de succès, il formate la réponse ; en cas d'erreur, il renvoie un code 404 sans jamais lever d'exception lourde.&#10;• Transition : Ce contrôleur HTTP répond parfaitement au besoin d'une API. Mais pour notre interface utilisateur, nous voulons de la réactivité immédiate sans rechargement : c'est là qu'intervient Phoenix LiveView.">
         <div class="slide-content">
           <header class="slide-header">
@@ -1454,10 +1635,15 @@ end</code></pre>
               </div>
               <h3>Une transformation de données immuable</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
-                <li><strong>Action = Fonction pure :</strong> L'action reçoit <code>(conn, params)</code> et renvoie une nouvelle structure <code>conn</code> transformée.</li>
-                <li><strong>Pattern Matching en signature :</strong> Déstructuration immédiate des paramètres d'URL (<code>%{"id" =&gt; id}</code>).</li>
-                <li><strong>Algorithmique dans le Contexte :</strong> Le contrôleur n'exécute pas de SQL, il appelle <code>Expenses.calculate_settlements/1</code>.</li>
-                <li><strong>Rendu sans exception :</strong> Les cas d'erreur (<code>{:error, :not_found}</code>) sont gérés par retour de statuts HTTP propres sans crash.</li>
+                <li><strong>Action = Fonction pure :</strong> L'action reçoit <code>(conn, params)</code> et renvoie une
+                  nouvelle structure <code>conn</code> transformée.</li>
+                <li><strong>Pattern Matching en signature :</strong> Déstructuration immédiate des paramètres d'URL
+                  (<code>%{"id" =&gt; id}</code>).</li>
+                <li><strong>Algorithmique dans le Contexte :</strong> Le contrôleur n'exécute pas de SQL, il appelle
+                  <code>Expenses.calculate_settlements/1</code>.
+                </li>
+                <li><strong>Rendu sans exception :</strong> Les cas d'erreur (<code>{:error, :not_found}</code>) sont
+                  gérés par retour de statuts HTTP propres sans crash.</li>
               </ul>
             </div>
 
@@ -1495,7 +1681,8 @@ end</code></pre>
 
           <div class="summary-box" style="margin-top: 1.5rem;">
             <span>🎯</span>
-            <span><strong>Règle d'or :</strong> Zéro état persistant dans le contrôleur : f(conn, params) -&gt; conn. Prévisible, testable et sans effets de bord.</span>
+            <span><strong>Règle d'or :</strong> Zéro état persistant dans le contrôleur : f(conn, params) -&gt; conn.
+              Prévisible, testable et sans effets de bord.</span>
           </div>
         </div>
 
@@ -1516,7 +1703,8 @@ end</code></pre>
               <span class="pill-tag gray">⏱ 3 min 30 &bull; Slide 25/36</span>
             </div>
             <h2 class="slide-title">LiveView &amp; PubSub : Collaboration Temps Réel Native</h2>
-            <div class="slide-subtitle">Synchronisation instantanée entre utilisateurs sans Redis ni polling JavaScript</div>
+            <div class="slide-subtitle">Synchronisation instantanée entre utilisateurs sans Redis ni polling JavaScript
+            </div>
           </header>
 
           <div class="split-code">
@@ -1526,10 +1714,14 @@ end</code></pre>
               </div>
               <h3>La Triade Réactive de Phoenix</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
-                <li><strong>1. Abonnement PubSub (<code>mount/3</code>) :</strong> À l'ouverture du WebSocket, le client s'abonne au topic <code>"wallet:#{id}"</code> sur la BEAM.</li>
-                <li><strong>2. Événement utilisateur (<code>handle_event</code>) :</strong> Clic sur supprimer une dépense &rarr; mise à jour en base et diffusion instantanée.</li>
-                <li><strong>3. Réception synchrone (<code>handle_info</code>) :</strong> Tous les membres connectés reçoivent <code>{:wallet_updated, id}</code> et leur affichage s'actualise.</li>
-                <li><strong>Diffing minimal :</strong> Seuls les quelques octets modifiés transitent sur le WebSocket (&lt; 10 ms de latence).</li>
+                <li><strong>1. Abonnement PubSub (<code>mount/3</code>) :</strong> À l'ouverture du WebSocket, le client
+                  s'abonne au topic <code>"wallet:#{id}"</code> sur la BEAM.</li>
+                <li><strong>2. Événement utilisateur (<code>handle_event</code>) :</strong> Clic sur supprimer une
+                  dépense &rarr; mise à jour en base et diffusion instantanée.</li>
+                <li><strong>3. Réception synchrone (<code>handle_info</code>) :</strong> Tous les membres connectés
+                  reçoivent <code>{:wallet_updated, id}</code> et leur affichage s'actualise.</li>
+                <li><strong>Diffing minimal :</strong> Seuls les quelques octets modifiés transitent sur le WebSocket
+                  (&lt; 10 ms de latence).</li>
               </ul>
             </div>
 
@@ -1567,7 +1759,8 @@ end</code></pre>
 
           <div class="summary-box" style="margin-top: 1.5rem;">
             <span>🔄</span>
-            <span><strong>Révolution :</strong> Alice supprime une dépense &rarr; l'écran de Bob ajuste ses soldes en direct sans recharger la page et sans une ligne de JS.</span>
+            <span><strong>Révolution :</strong> Alice supprime une dépense &rarr; l'écran de Bob ajuste ses soldes en
+              direct sans recharger la page et sans une ligne de JS.</span>
           </div>
         </div>
 
@@ -1588,7 +1781,8 @@ end</code></pre>
               <span class="pill-tag gray">⏱ 1 min 30 &bull; Slide 26/36</span>
             </div>
             <h2 class="slide-title">Matrice Décisionnelle : Choisir l'Outil Adapté</h2>
-            <div class="slide-subtitle">Pourquoi « Les bons comptes » combine harmonieusement contrôleurs HTTP et LiveView</div>
+            <div class="slide-subtitle">Pourquoi « Les bons comptes » combine harmonieusement contrôleurs HTTP et
+              LiveView</div>
           </header>
 
           <div class="grid-2">
@@ -1598,10 +1792,14 @@ end</code></pre>
               </div>
               <h3>Cas d'Usage Recommandés</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
-                <li><strong>APIs REST / JSON publiques :</strong> Endpoints exposés aux tiers ou applications mobiles (<code>SettlementController</code>).</li>
-                <li><strong>Cookies d'authentification :</strong> Écriture sécurisée des en-têtes HTTP de session (<code>UserSessionController</code>).</li>
-                <li><strong>Webhooks externes :</strong> Réception des callbacks de passerelles de paiement (Stripe).</li>
-                <li><strong>Téléchargements de fichiers :</strong> Streaming de bilans ou d'exports comptables PDF/CSV.</li>
+                <li><strong>APIs REST / JSON publiques :</strong> Endpoints exposés aux tiers ou applications mobiles
+                  (<code>SettlementController</code>).</li>
+                <li><strong>Cookies d'authentification :</strong> Écriture sécurisée des en-têtes HTTP de session
+                  (<code>UserSessionController</code>).</li>
+                <li><strong>Webhooks externes :</strong> Réception des callbacks de passerelles de paiement (Stripe).
+                </li>
+                <li><strong>Téléchargements de fichiers :</strong> Streaming de bilans ou d'exports comptables PDF/CSV.
+                </li>
               </ul>
             </div>
 
@@ -1611,17 +1809,22 @@ end</code></pre>
               </div>
               <h3>Cas d'Usage Privilégiés</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
-                <li><strong>Interfaces collaboratives :</strong> Modification partagée et temps réel de dépenses (<code>WalletLive.Show</code>).</li>
-                <li><strong>Formulaires réactifs :</strong> Validation en direct à la frappe sans duplication de code front/back.</li>
-                <li><strong>Tableaux de bord dynamiques :</strong> Visualisation instantanée des soldes et des dettes croisées.</li>
-                <li><strong>Productivité maximale :</strong> Élimination du boilerplate d'API REST pour la majorité des vues.</li>
+                <li><strong>Interfaces collaboratives :</strong> Modification partagée et temps réel de dépenses
+                  (<code>WalletLive.Show</code>).</li>
+                <li><strong>Formulaires réactifs :</strong> Validation en direct à la frappe sans duplication de code
+                  front/back.</li>
+                <li><strong>Tableaux de bord dynamiques :</strong> Visualisation instantanée des soldes et des dettes
+                  croisées.</li>
+                <li><strong>Productivité maximale :</strong> Élimination du boilerplate d'API REST pour la majorité des
+                  vues.</li>
               </ul>
             </div>
           </div>
 
           <div class="summary-box" style="margin-top: 1.5rem;">
             <span>⚖️</span>
-            <span><strong>Synthèse :</strong> Phoenix n'impose aucun dogme : il associe la robustesse du HTTP classique à la réactivité d'une SPA moderne.</span>
+            <span><strong>Synthèse :</strong> Phoenix n'impose aucun dogme : il associe la robustesse du HTTP classique
+              à la réactivité d'une SPA moderne.</span>
           </div>
         </div>
 
@@ -1652,9 +1855,11 @@ end</code></pre>
               </div>
               <h3>Démonstration sur l'Écran</h3>
               <ul class="bullet-check" style="margin-top: 0.75rem;">
-                <li><strong>Bascule immédiate sur l'écran partagé :</strong> Tout se déroule en direct dans l'éditeur (VS Code) et le terminal.</li>
+                <li><strong>Bascule immédiate sur l'écran partagé :</strong> Tout se déroule en direct dans l'éditeur
+                  (VS Code) et le terminal.</li>
                 <li><strong>Session interactive :</strong> Démonstration pratique et observation en temps réel.</li>
-                <li><strong>Validation concrète :</strong> Mise à l'épreuve des flux LiveView et de la synchronisation collaborative.</li>
+                <li><strong>Validation concrète :</strong> Mise à l'épreuve des flux LiveView et de la synchronisation
+                  collaborative.</li>
               </ul>
             </div>
 
@@ -1663,9 +1868,11 @@ end</code></pre>
                 <span class="pill-tag gray">Backup Vidéo</span>
               </div>
               <h3>Vidéo de Secours (7 min)</h3>
-              <p style="color: var(--text-muted); margin-bottom: 1rem;">Enregistrement complet chapitré, prêt à être lancé immédiatement si besoin.</p>
+              <p style="color: var(--text-muted); margin-bottom: 1rem;">Enregistrement complet chapitré, prêt à être
+                lancé immédiatement si besoin.</p>
               <div style="text-align: center; margin-top: 1.25rem;">
-                <a href="assets/videos/backup_demo.mp4" target="_blank" class="btn-action" style="display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none;">
+                <a href="assets/videos/backup_demo.mp4" target="_blank" class="btn-action"
+                  style="display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none;">
                   <span>▶</span> Lancer la Vidéo de Secours (backup_demo.mp4)
                 </a>
               </div>
@@ -1720,16 +1927,20 @@ end</code></pre>
             </div>
 
             <div id="quizExplain29" class="quiz-explanation-box">
-              <strong style="color: var(--accent-success); font-size: 1.05rem;">✔ Bonne réponse : Option A (Le paradigme fonctionnel)</strong>
+              <strong style="color: var(--accent-success); font-size: 1.05rem;">✔ Bonne réponse : Option A (Le paradigme
+                fonctionnel)</strong>
               <p style="margin-top: 0.35rem; margin-bottom: 0;">
-                Elixir est un langage purement fonctionnel : les données y sont strictement immuables, les fonctions sont des citoyennes de premier rang sans effets de bord cachés, et les classes ou l'héritage mutable sont totalement absents au profit de modules et de structures de données pures.
+                Elixir est un langage purement fonctionnel : les données y sont strictement immuables, les fonctions
+                sont des citoyennes de premier rang sans effets de bord cachés, et les classes ou l'héritage mutable
+                sont totalement absents au profit de modules et de structures de données pures.
               </p>
             </div>
           </div>
 
           <div class="summary-box" style="margin-top: 1.25rem;">
             <span>💡</span>
-            <span>Cliquez sur une option pour valider votre réponse en direct et afficher l'explication détaillée.</span>
+            <span>Cliquez sur une option pour valider votre réponse en direct et afficher l'explication
+              détaillée.</span>
           </div>
         </div>
 
@@ -1774,16 +1985,20 @@ end</code></pre>
             </div>
 
             <div id="quizExplain30" class="quiz-explanation-box">
-              <strong style="color: var(--accent-success); font-size: 1.05rem;">✔ Bonne réponse : Option C (Environ 2 Ko)</strong>
+              <strong style="color: var(--accent-success); font-size: 1.05rem;">✔ Bonne réponse : Option C (Environ 2
+                Ko)</strong>
               <p style="margin-top: 0.35rem; margin-bottom: 0;">
-                Contrairement aux threads lourds des systèmes d'exploitation (qui réservent couramment 1 à 2 Mo de mémoire), un micro-processus BEAM démarre avec seulement environ 2 Ko de mémoire vive. Cette ultra-légèreté permet d'en faire tourner des millions simultanément sur un simple ordinateur portable.
+                Contrairement aux threads lourds des systèmes d'exploitation (qui réservent couramment 1 à 2 Mo de
+                mémoire), un micro-processus BEAM démarre avec seulement environ 2 Ko de mémoire vive. Cette
+                ultra-légèreté permet d'en faire tourner des millions simultanément sur un simple ordinateur portable.
               </p>
             </div>
           </div>
 
           <div class="summary-box" style="margin-top: 1.25rem;">
             <span>💡</span>
-            <span>Cliquez sur une option pour valider votre réponse en direct et afficher l'explication détaillée.</span>
+            <span>Cliquez sur une option pour valider votre réponse en direct et afficher l'explication
+              détaillée.</span>
           </div>
         </div>
 
@@ -1804,7 +2019,8 @@ end</code></pre>
               <span class="pill-tag gray">⏱ 1 min &bull; Slide 30/36</span>
             </div>
             <h2 class="slide-title">Que signifie la philosophie « Let it crash » ?</h2>
-            <div class="slide-subtitle">Décryptez le secret de la haute disponibilité et de la tolérance aux pannes</div>
+            <div class="slide-subtitle">Décryptez le secret de la haute disponibilité et de la tolérance aux pannes
+            </div>
           </header>
 
           <div class="quiz-container">
@@ -1828,16 +2044,21 @@ end</code></pre>
             </div>
 
             <div id="quizExplain31" class="quiz-explanation-box">
-              <strong style="color: var(--accent-success); font-size: 1.05rem;">✔ Bonne réponse : Option A (Le processus meurt et est réinitialisé proprement)</strong>
+              <strong style="color: var(--accent-success); font-size: 1.05rem;">✔ Bonne réponse : Option A (Le processus
+                meurt et est réinitialisé proprement)</strong>
               <p style="margin-top: 0.35rem; margin-bottom: 0;">
-                En Elixir, on n'essaie pas d'entourer tout le code de blocs défensifs try/catch. Grâce à l'isolation totale des processus et aux superviseurs (Supervisors), un processus rencontrant une anomalie meurt immédiatement sans polluer la mémoire des autres, et son superviseur le recrée instantanément dans un état sain connu.
+                En Elixir, on n'essaie pas d'entourer tout le code de blocs défensifs try/catch. Grâce à l'isolation
+                totale des processus et aux superviseurs (Supervisors), un processus rencontrant une anomalie meurt
+                immédiatement sans polluer la mémoire des autres, et son superviseur le recrée instantanément dans un
+                état sain connu.
               </p>
             </div>
           </div>
 
           <div class="summary-box" style="margin-top: 1.25rem;">
             <span>💡</span>
-            <span>Cliquez sur une option pour valider votre réponse en direct et afficher l'explication détaillée.</span>
+            <span>Cliquez sur une option pour valider votre réponse en direct et afficher l'explication
+              détaillée.</span>
           </div>
         </div>
 
@@ -1882,16 +2103,21 @@ end</code></pre>
             </div>
 
             <div id="quizExplain32" class="quiz-explanation-box">
-              <strong style="color: var(--accent-success); font-size: 1.05rem;">✔ Bonne réponse : Option D (L'équivalent d'une Servlet HTTP en Java)</strong>
+              <strong style="color: var(--accent-success); font-size: 1.05rem;">✔ Bonne réponse : Option D (L'équivalent
+                d'une Servlet HTTP en Java)</strong>
               <p style="margin-top: 0.35rem; margin-bottom: 0;">
-                Plug est la spécification formelle et l'abstraction centrale du web en Elixir (comparable aux Servlets Java ou aux middlewares Rack). Un Plug reçoit la structure de connexion <code>%Plug.Conn{}</code> en entrée et applique une transformation pure pour produire la réponse HTTP au travers d'un pipeline composable.
+                Plug est la spécification formelle et l'abstraction centrale du web en Elixir (comparable aux Servlets
+                Java ou aux middlewares Rack). Un Plug reçoit la structure de connexion <code>%Plug.Conn{}</code> en
+                entrée et applique une transformation pure pour produire la réponse HTTP au travers d'un pipeline
+                composable.
               </p>
             </div>
           </div>
 
           <div class="summary-box" style="margin-top: 1.25rem;">
             <span>💡</span>
-            <span>Cliquez sur une option pour valider votre réponse en direct et afficher l'explication détaillée.</span>
+            <span>Cliquez sur une option pour valider votre réponse en direct et afficher l'explication
+              détaillée.</span>
           </div>
         </div>
 
@@ -1936,16 +2162,20 @@ end</code></pre>
             </div>
 
             <div id="quizExplain33" class="quiz-explanation-box">
-              <strong style="color: var(--accent-success); font-size: 1.05rem;">✔ Bonne réponse : Option C (À séparer le métier de l'interface web)</strong>
+              <strong style="color: var(--accent-success); font-size: 1.05rem;">✔ Bonne réponse : Option C (À séparer le
+                métier de l'interface web)</strong>
               <p style="margin-top: 0.35rem; margin-bottom: 0;">
-                Les Contexts sont des modules Elixir dédiés qui définissent les frontières et l'API publique de votre logique métier. Ils encapsulent la persistance (Ecto) et isolent strictement les règles métier des couches d'acheminement et de présentation (contrôleurs web, LiveView, API JSON).
+                Les Contexts sont des modules Elixir dédiés qui définissent les frontières et l'API publique de votre
+                logique métier. Ils encapsulent la persistance (Ecto) et isolent strictement les règles métier des
+                couches d'acheminement et de présentation (contrôleurs web, LiveView, API JSON).
               </p>
             </div>
           </div>
 
           <div class="summary-box" style="margin-top: 1.25rem;">
             <span>💡</span>
-            <span>Cliquez sur une option pour valider votre réponse en direct et afficher l'explication détaillée.</span>
+            <span>Cliquez sur une option pour valider votre réponse en direct et afficher l'explication
+              détaillée.</span>
           </div>
         </div>
 
@@ -1990,16 +2220,21 @@ end</code></pre>
             </div>
 
             <div id="quizExplain34" class="quiz-explanation-box">
-              <strong style="color: var(--accent-success); font-size: 1.05rem;">✔ Bonne réponse : Option D (Par échange de messages asynchrones)</strong>
+              <strong style="color: var(--accent-success); font-size: 1.05rem;">✔ Bonne réponse : Option D (Par échange
+                de messages asynchrones)</strong>
               <p style="margin-top: 0.35rem; margin-bottom: 0;">
-                Sur la BEAM, chaque processus possède son propre tas mémoire privé et étanche. Les processus ne partagent jamais d'adresse mémoire : ils communiquent exclusivement par passage de messages asynchrones déposés dans la boîte aux lettres (mailbox) du destinataire, éliminant totalement les verrous, conditions de course et blocages mutuels.
+                Sur la BEAM, chaque processus possède son propre tas mémoire privé et étanche. Les processus ne
+                partagent jamais d'adresse mémoire : ils communiquent exclusivement par passage de messages asynchrones
+                déposés dans la boîte aux lettres (mailbox) du destinataire, éliminant totalement les verrous,
+                conditions de course et blocages mutuels.
               </p>
             </div>
           </div>
 
           <div class="summary-box" style="margin-top: 1.25rem;">
             <span>💡</span>
-            <span>Cliquez sur une option pour valider votre réponse en direct et afficher l'explication détaillée.</span>
+            <span>Cliquez sur une option pour valider votre réponse en direct et afficher l'explication
+              détaillée.</span>
           </div>
         </div>
 
@@ -2044,16 +2279,20 @@ end</code></pre>
             </div>
 
             <div id="quizExplain35" class="quiz-explanation-box">
-              <strong style="color: var(--accent-success); font-size: 1.05rem;">✔ Bonne réponse : Option D (Il effectue un filtrage par motif)</strong>
+              <strong style="color: var(--accent-success); font-size: 1.05rem;">✔ Bonne réponse : Option D (Il effectue
+                un filtrage par motif)</strong>
               <p style="margin-top: 0.35rem; margin-bottom: 0;">
-                En Elixir, le symbole <code>=</code> n'est pas une simple affectation, mais l'opérateur de filtrage par motif (Pattern Matching). Il vérifie la concordance des structures à gauche et à droite, valide la forme des données et extrait/lie directement les variables internes en cas de correspondance.
+                En Elixir, le symbole <code>=</code> n'est pas une simple affectation, mais l'opérateur de filtrage par
+                motif (Pattern Matching). Il vérifie la concordance des structures à gauche et à droite, valide la forme
+                des données et extrait/lie directement les variables internes en cas de correspondance.
               </p>
             </div>
           </div>
 
           <div class="summary-box" style="margin-top: 1.25rem;">
             <span>💡</span>
-            <span>Cliquez sur une option pour valider votre réponse en direct et afficher l'explication détaillée.</span>
+            <span>Cliquez sur une option pour valider votre réponse en direct et afficher l'explication
+              détaillée.</span>
           </div>
         </div>
 
@@ -2062,7 +2301,7 @@ end</code></pre>
         </div>
       </section>
 
-    
+
       <!-- ==========================================
            SLIDE 35 : TP DISTANCIEL — CADRAGE, FORK & BOOT LOCAL
            ========================================== -->
@@ -2076,7 +2315,8 @@ end</code></pre>
               <span class="pill-tag gray">⏱ 2 min &bull; Slide 35/36</span>
             </div>
             <h2 class="slide-title">Lancement du TP : Fork &amp; Environnement Docker Local</h2>
-            <div class="slide-subtitle">Démarrage autonome sur votre machine — zéro installation Elixir ou PostgreSQL requise</div>
+            <div class="slide-subtitle">Démarrage autonome sur votre machine — zéro installation Elixir ou PostgreSQL
+              requise</div>
           </header>
 
           <div class="stepper-horizontal" style="margin-bottom: 1.15rem;">
@@ -2112,11 +2352,19 @@ end</code></pre>
               </div>
               <h3>Base Fournie Clé en Main</h3>
               <ul style="padding-left: 0; margin-top: 0.75rem; margin-bottom: 0; list-style: none;">
-                <li class="bullet-check" style="margin-bottom: 0.65rem;"><strong>Autonomie à distance (2h) :</strong> Chaque poste embarque sa propre base PostgreSQL isolée en local.</li>
-                <li class="bullet-check" style="margin-bottom: 0.65rem;"><strong>Zéro code <em>from scratch</em> :</strong> Authentification, porte-monnaies et interface LiveView sont déjà en place.</li>
-                <li class="bullet-check" style="margin-bottom: 0.65rem;"><strong>Stack conteneurisée :</strong> Elixir 1.17, Phoenix 1.8, Ecto SQL 3.13 et PostgreSQL 16 Alpine.</li>
-                <li class="bullet-check" style="margin-bottom: 0.65rem;"><strong>Bac à sable TDD :</strong> Suite <code>tp_expenses_test.exs</code> avec rollback SQL automatique entre chaque test.</li>
-                <li class="bullet-check" style="margin-bottom: 0;"><strong>Comptes prêts :</strong> <code>alice@exemple.com</code> (<code>password123</code>) et <code>admin@exemple.com</code> (<code>admin123</code>).</li>
+                <li class="bullet-check" style="margin-bottom: 0.65rem;"><strong>Autonomie à distance (2h) :</strong>
+                  Chaque poste embarque sa propre base PostgreSQL isolée en local.</li>
+                <li class="bullet-check" style="margin-bottom: 0.65rem;"><strong>Zéro code <em>from scratch</em>
+                    :</strong> Authentification, porte-monnaies et interface LiveView sont déjà en place.</li>
+                <li class="bullet-check" style="margin-bottom: 0.65rem;"><strong>Stack conteneurisée :</strong> Elixir
+                  1.17, Phoenix 1.8, Ecto SQL 3.13 et PostgreSQL 16 Alpine.</li>
+                <li class="bullet-check" style="margin-bottom: 0.65rem;"><strong>Bac à sable TDD :</strong> Suite
+                  <code>tp_expenses_test.exs</code> avec rollback SQL automatique entre chaque test.
+                </li>
+                <li class="bullet-check" style="margin-bottom: 0;"><strong>Comptes prêts :</strong>
+                  <code>alice@exemple.com</code> (<code>password123</code>) et <code>admin@exemple.com</code>
+                  (<code>admin123</code>).
+                </li>
               </ul>
             </div>
 
@@ -2130,7 +2378,8 @@ end</code></pre>
                   <span>bash &bull; setup distanciel</span>
                   <span style="color: var(--accent-primary);">Docker Local</span>
                 </div>
-                <pre style="margin: 0; padding: 0; background: transparent; border: none; font-size: 0.76rem; line-height: 1.42; white-space: pre-wrap;"><code class="language-bash"># 1. Cloner votre fork (URL communiquée après la séance)
+                <pre
+                  style="margin: 0; padding: 0; background: transparent; border: none; font-size: 0.76rem; line-height: 1.42; white-space: pre-wrap;"><code class="language-bash"># 1. Cloner votre fork (URL communiquée après la séance)
 git clone &lt;URL_DU_DEPOT_FORK&gt; &amp;&amp; cd les_bons_comptes
 git checkout feature/tp-if
 
@@ -2147,7 +2396,8 @@ docker compose exec web mix test test/les_bons_comptes/tp_expenses_test.exs</cod
 
           <div class="summary-box" style="margin-top: 1rem; justify-content: center; text-align: center;">
             <span>🔗</span>
-            <span><strong>Récupération du dépôt :</strong> Le lien exact à forker sera partagé immédiatement à l'issue de la présentation.</span>
+            <span><strong>Récupération du dépôt :</strong> Le lien exact à forker sera partagé immédiatement à l'issue
+              de la présentation.</span>
           </div>
         </div>
 
@@ -2169,7 +2419,8 @@ docker compose exec web mix test test/les_bons_comptes/tp_expenses_test.exs</cod
               <span class="pill-tag gray">⏱ 3 min &bull; Slide 36/36</span>
             </div>
             <h2 class="slide-title">Vos 4 Missions TDD : Ecto, Pipe &amp; Phoenix LiveView</h2>
-            <div class="slide-subtitle">Compléter le CRUD des dépenses guidé par <code>ExUnit</code> puis observer le rendu temps réel</div>
+            <div class="slide-subtitle">Compléter le CRUD des dépenses guidé par <code>ExUnit</code> puis observer le
+              rendu temps réel</div>
           </header>
 
           <div class="grid-3">
@@ -2179,9 +2430,14 @@ docker compose exec web mix test test/les_bons_comptes/tp_expenses_test.exs</cod
               </div>
               <h3>Premier Test ExUnit (TDD)</h3>
               <ul style="padding-left: 0; margin-top: 0.65rem; margin-bottom: 0; list-style: none;">
-                <li class="bullet-check"><strong>Observer :</strong> Analyser l'anatomie d'un test dans <code>tp_expenses_test.exs</code>.</li>
-                <li class="bullet-check"><strong>Écrire un test :</strong> Tester le rejet d'une dépense avec un montant <code>&lt;= 0</code>.</li>
-                <li class="bullet-check"><strong>Boucle Rouge &rarr; Vert :</strong> Valider le comportement attendu avant d'implémenter.</li>
+                <li class="bullet-check"><strong>Observer :</strong> Analyser l'anatomie d'un test dans
+                  <code>tp_expenses_test.exs</code>.
+                </li>
+                <li class="bullet-check"><strong>Écrire un test :</strong> Tester le rejet d'une dépense avec un montant
+                  <code>&lt;= 0</code>.
+                </li>
+                <li class="bullet-check"><strong>Boucle Rouge &rarr; Vert :</strong> Valider le comportement attendu
+                  avant d'implémenter.</li>
               </ul>
             </div>
 
@@ -2191,9 +2447,14 @@ docker compose exec web mix test test/les_bons_comptes/tp_expenses_test.exs</cod
               </div>
               <h3>CRUD &amp; Pagination Ecto</h3>
               <ul style="padding-left: 0; margin-top: 0.65rem; margin-bottom: 0; list-style: none;">
-                <li class="bullet-check"><strong>3.1–3.2 Changeset :</strong> Débloquer la création dans <code>Expense.changeset/2</code> (validations métier).</li>
-                <li class="bullet-check"><strong>3.3 Pagination :</strong> Chaîner <code>list_expenses_for_wallet/1 |&gt; Pagination.paginate/3</code>.</li>
-                <li class="bullet-check"><strong>3.4 Suppression :</strong> Contrôler statut <code>"open"</code> et droits via <code>cond do</code> dans <code>delete_expense/2</code>.</li>
+                <li class="bullet-check"><strong>3.1–3.2 Changeset :</strong> Débloquer la création dans
+                  <code>Expense.changeset/2</code> (validations métier).
+                </li>
+                <li class="bullet-check"><strong>3.3 Pagination :</strong> Chaîner
+                  <code>list_expenses_for_wallet/1 |&gt; Pagination.paginate/3</code>.
+                </li>
+                <li class="bullet-check"><strong>3.4 Suppression :</strong> Contrôler statut <code>"open"</code> et
+                  droits via <code>cond do</code> dans <code>delete_expense/2</code>.</li>
               </ul>
             </div>
 
@@ -2203,16 +2464,100 @@ docker compose exec web mix test test/les_bons_comptes/tp_expenses_test.exs</cod
               </div>
               <h3>Validation &amp; LiveView</h3>
               <ul style="padding-left: 0; margin-top: 0.65rem; margin-bottom: 0; list-style: none;">
-                <li class="bullet-check"><strong>Critère TDD :</strong> Obtenir <code>6 tests, 0 failures</code> sur ExUnit.</li>
-                <li class="bullet-check"><strong>Test navigateur :</strong> Connexion sur <code>localhost:4000</code> (<code>alice@exemple.com</code> / <code>password123</code>).</li>
-                <li class="bullet-check"><strong>Temps réel :</strong> Ajout sans rechargement, pagination WebSocket (<code>?page=2</code>) et suppression.</li>
+                <li class="bullet-check"><strong>Critère TDD :</strong> Obtenir <code>6 tests, 0 failures</code> sur
+                  ExUnit.</li>
+                <li class="bullet-check"><strong>Test navigateur :</strong> Connexion sur <code>localhost:4000</code>
+                  (<code>alice@exemple.com</code> / <code>password123</code>).</li>
+                <li class="bullet-check"><strong>Temps réel :</strong> Ajout sans rechargement, pagination WebSocket
+                  (<code>?page=2</code>) et suppression.</li>
               </ul>
             </div>
           </div>
 
           <div class="summary-box" style="margin-top: 1.25rem; justify-content: center; text-align: center;">
             <span>🚀</span>
-            <span><strong>Fil conducteur complet :</strong> Le guide pas-à-pas détaillé et une cheat-sheet Elixir sont intégrés dans <code>TP.md</code>. Bon TP à tous !</span>
+            <span><strong>Fil conducteur complet :</strong> Le guide pas-à-pas détaillé et une cheat-sheet Elixir sont
+              intégrés dans <code>TP.md</code>. Bon TP à tous !</span>
+          </div>
+        </div>
+
+        <div class="slide-logo bottom-left logo-lg">
+          <img src="assets/logos/faculte.svg" alt="Faculté des Sciences et Technologies">
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SLIDE 37 : CONCLUSION ET OUVERTURE
+           ========================================== -->
+      <section class="slide" data-slide="37" data-title="Conclusion et Ouverture"
+        data-notes="• Synthèse finale (1 min) : Voici les trois idées fortes à retenir de cette séance : la concurrence légère et la tolérance aux pannes de la BEAM, le découplage propre de Phoenix avec Plug et les Contexts, et la réactivité temps réel de LiveView sans complexité JavaScript.&#10;• Recul critique : Comme toute technologie, Elixir et Phoenix excellent sur le temps réel, les APIs à forte concurrence et les systèmes distribués (Discord, WhatsApp), mais ne sont pas faits pour du calcul intensif CPU pur comme le traitement vidéo ou le Machine Learning natif.&#10;• Clôture : Vous avez maintenant toutes les cartes en main pour attaquer le TP sur Les Bons Comptes !">
+        <div class="slide-content">
+          <header class="slide-header">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+              <span class="pill-tag solid">CONCLUSION ET OUVERTURE</span>
+              <span class="pill-tag gray">⏱ 1 min &bull; Slide 37/37</span>
+            </div>
+            <h2 class="slide-title">Ce qu'il faut retenir d'Elixir et Phoenix</h2>
+            <div class="slide-subtitle">Trois piliers techniques, cas d'usage en production et limites à connaître</div>
+          </header>
+
+          <div class="grid-3">
+            <div class="x-card">
+              <div style="margin-bottom: 0.5rem;">
+                <span class="pill-tag gray">1. Socle Elixir et BEAM</span>
+              </div>
+              <h3>Fonctionnel et Résilient</h3>
+              <ul style="padding-left: 0; margin-top: 0.65rem; margin-bottom: 0; list-style: none;">
+                <li class="bullet-check">Immuabilité, Pattern Matching (<code>=</code>) et Pipe (<code>|&gt;</code>).</li>
+                <li class="bullet-check">Micro-processus isolés (~2 Ko) et supervision <em>« Let it crash »</em>.</li>
+              </ul>
+            </div>
+
+            <div class="x-card featured">
+              <div style="margin-bottom: 0.5rem;">
+                <span class="pill-tag solid">2. Architecture Phoenix</span>
+              </div>
+              <h3>Pipeline, Routage et Métier</h3>
+              <ul style="padding-left: 0; margin-top: 0.65rem; margin-bottom: 0; list-style: none;">
+                <li class="bullet-check">Pipeline pur <code>Plug</code> (<code>%Plug.Conn{}</code>), scopes et <code>live_session</code>.</li>
+                <li class="bullet-check">Contrôleurs purs, isolation métier via <code>Contexts</code> et BDD <code>Ecto</code>.</li>
+              </ul>
+            </div>
+
+            <div class="x-card featured">
+              <div style="margin-bottom: 0.5rem;">
+                <span class="pill-tag solid">3. Phoenix Temps Réel</span>
+              </div>
+              <h3>LiveView, HEEx et PubSub</h3>
+              <ul style="padding-left: 0; margin-top: 0.65rem; margin-bottom: 0; list-style: none;">
+                <li class="bullet-check">Diffs chirurgicaux sur WebSocket sans SPA lourde (vs Thymeleaf).</li>
+                <li class="bullet-check"><code>PubSub</code> distribué natif (sans Redis) et duo HTTP / LiveView.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="grid-2" style="margin-top: 1rem;">
+            <div class="x-card">
+              <div style="margin-bottom: 0.45rem;">
+                <span class="pill-tag solid">Idéal pour</span>
+              </div>
+              <p style="color: var(--text-muted); font-size: 0.92rem; margin: 0;">Applications temps réel (chats, tableaux de bord collaboratifs), APIs à forte concurrence et systèmes distribués (ex. Discord, WhatsApp sur Erlang).</p>
+            </div>
+
+            <div class="x-card">
+              <div style="margin-bottom: 0.45rem;">
+                <span class="pill-tag gray">À éviter pour</span>
+              </div>
+              <p style="color: var(--text-muted); font-size: 0.92rem; margin: 0;">Calcul intensif CPU pur (traitement vidéo, Machine Learning natif) ou projets exigeant un vaste écosystème de bibliothèques métier prêtes à l'emploi.</p>
+            </div>
+          </div>
+
+          <div class="summary-box" style="margin-top: 1rem; justify-content: center; text-align: center;">
+            <span>🚀</span>
+            <span><strong>À vous de jouer :</strong> Retrouvez le guide complet du TP dans <a
+                href="https://github.com/IF-LGAM/IF/blob/feature/tp-if/les_bons_comptes/TP.md" target="_blank"
+                rel="noopener noreferrer"
+                class="text-link">github.com/IF-LGAM/IF/blob/feature/tp-if/les_bons_comptes/TP.md</a> !</span>
           </div>
         </div>
 
